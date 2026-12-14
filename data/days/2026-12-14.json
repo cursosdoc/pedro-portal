@@ -1,0 +1,386 @@
+{
+  "schema": 1,
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T07:53:10+00:00",
+  "status": "ok",
+  "data_refreshed": "2026-12-14",
+  "window_from": "2026-12-13T00:30:07+00:00",
+  "catch_up": true,
+  "days_covered": 2,
+  "first_digest": false,
+  "stats": {
+    "pending": 6,
+    "ad_text": 5,
+    "passed_gates": 4,
+    "kept": 1,
+    "shown": 5,
+    "held_over": 0,
+    "waiting_for_ad": 0,
+    "low": 4,
+    "removed": 0,
+    "excluded": 1,
+    "excluded_location": 0,
+    "excluded_clearance": 1,
+    "dropped": 0,
+    "sources_failed": 8,
+    "top": 0,
+    "check": 0,
+    "high_pay": 0,
+    "ideal": 0,
+    "broad": 0,
+    "startups": 0
+  },
+  "notes": [
+    "1 excluded, not listed: 1 because they need security clearance, UK nationality or UK residency.",
+    "4 unlikely fits (gate, low score or reviewer call) are listed at the bottom with the reason, not hidden.",
+    "Ad text fetched for 3 postings today"
+  ],
+  "items": [
+    {
+      "key": "d2e53fa297591ae7",
+      "dup_keys": [],
+      "section": "maybe",
+      "sector": "Teaching",
+      "stage": "Public and academic",
+      "high_pay": false,
+      "pay": "£26,157",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "",
+      "broad": false,
+      "broad_why": "",
+      "title": "Graduate Maths Tutor",
+      "employer": "Harris Academy Billericay",
+      "hub": "UK (unspecified)",
+      "closes": "2027-01-04",
+      "type_id": 7,
+      "type_name": "National lab / science graduate scheme",
+      "fit": 2.08,
+      "cv": "General graduate",
+      "why": "\"Science outreach presenter to high-school students; symposium co-organiser\" plus a 5 year physics degree with heavy maths",
+      "angle": "Physicist who has already presented science to secondary pupils and can tutor maths with real applications.",
+      "flags": [
+        "sponsor licence unknown",
+        "fixed-term",
+        "£26,157",
+        "ad not read",
+        "asks a Maths degree or equivalent; argue physics counts",
+        "school tutor role, off profile"
+      ],
+      "url": "https://teaching-vacancies.service.gov.uk/jobs/graduate-maths-tutor-harris-academy-billericay",
+      "url_direct": "https://teaching-vacancies.service.gov.uk/jobs/graduate-maths-tutor-harris-academy-billericay",
+      "url_linkedin": "",
+      "first_seen": "2026-12-14",
+      "source": "Teaching Vacancies API (DfE)",
+      "ad_read": false,
+      "reviewed": true
+    },
+    {
+      "key": "779edf18106e03d3",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "Teaching",
+      "stage": "Public and academic",
+      "high_pay": false,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "degree discipline not accepted",
+      "broad": false,
+      "broad_why": "",
+      "title": "Technology Technician",
+      "employer": "Testwood School",
+      "hub": "Southampton-Solent",
+      "closes": "2027-01-11",
+      "type_id": 2,
+      "type_name": "Research / facility technician, experimental officer",
+      "fit": 1.91,
+      "cv": "Lab and vacuum hardware",
+      "why": "\"Xe implantation at multiple incidence angles and energies; SRIM predictive models to guide experimental design\" (ad mentions hands-on, maintain)",
+      "angle": "Hands-on vacuum maintenance and instrument reassembly; comfortable owning shared equipment.",
+      "flags": [
+        "sponsor licence unknown",
+        "dated 2026-12-11, first seen 2026-12-14; may be an older ad"
+      ],
+      "url": "https://teaching-vacancies.service.gov.uk/jobs/technology-technician-testwood-school",
+      "url_direct": "https://teaching-vacancies.service.gov.uk/jobs/technology-technician-testwood-school",
+      "url_linkedin": "",
+      "first_seen": "2026-12-14",
+      "source": "Teaching Vacancies API (DfE)",
+      "ad_read": true,
+      "reviewed": false
+    },
+    {
+      "key": "e428b489b4e71f88",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "Other",
+      "stage": "Unknown",
+      "high_pay": false,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "low fit score",
+      "broad": false,
+      "broad_why": "",
+      "title": "Maintenance Technician",
+      "employer": "Bourns",
+      "hub": "UK (unspecified)",
+      "closes": "rolling",
+      "type_id": 2,
+      "type_name": "Research / facility technician, experimental officer",
+      "fit": 1.8,
+      "cv": "Lab and vacuum hardware",
+      "why": "\"Maintained and repaired UHV components (gauges, valves, readouts); helped reassemble and test the ZERNIKELEIF facility\" (ad mentions cleanroom, ion implant, maintenance)",
+      "angle": "Hands-on vacuum maintenance and instrument reassembly; comfortable owning shared equipment.",
+      "flags": [
+        "sponsor licence unknown"
+      ],
+      "url": "https://jobs.bourns.com/job/Bedford-Maintenance-Technician-MK-41-7BJ/1458201300/",
+      "url_direct": "https://jobs.bourns.com/job/Bedford-Maintenance-Technician-MK-41-7BJ/1458201300/",
+      "url_linkedin": "",
+      "first_seen": "2026-12-14",
+      "source": "Indeed UK (JobSpy)",
+      "ad_read": true,
+      "reviewed": false
+    },
+    {
+      "key": "1c1ae288272ede76",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "University",
+      "stage": "Public and academic",
+      "high_pay": false,
+      "pay": "£34,630 to £37,369",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "low fit score",
+      "broad": false,
+      "broad_why": "",
+      "title": "Research Associate Palaeobiology - Life and Environmental Sciences - Geography, Earth and Environmental Sciences  - Grade 6 -108431",
+      "employer": "University of Birmingham",
+      "hub": "UK (unspecified)",
+      "closes": "2027-01-03",
+      "type_id": 1,
+      "type_name": "Research assistant (no PhD)",
+      "fit": 1.69,
+      "cv": "Modelling and simulation",
+      "why": "\"SIMION ion optics and SRIM implantation modelling\" (ad mentions model)",
+      "angle": "Lab independence from the first semester; rebuilt and extended a UHV ion-beam facility.",
+      "flags": [
+        "sponsor licence unknown",
+        "fixed-term",
+        "£34,630 to £37,369"
+      ],
+      "url": "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10510",
+      "url_direct": "https://edzz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_6001/job/10510",
+      "url_linkedin": "",
+      "first_seen": "2026-12-14",
+      "source": "University of Birmingham",
+      "ad_read": true,
+      "reviewed": false
+    },
+    {
+      "key": "d636eacec5641d9d",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "Teaching",
+      "stage": "Public and academic",
+      "high_pay": false,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "low fit score",
+      "broad": false,
+      "broad_why": "",
+      "title": "Cover Supervisor",
+      "employer": "Harris Academy Billericay",
+      "hub": "UK (unspecified)",
+      "closes": "2027-01-04",
+      "type_id": 25,
+      "type_name": "Teaching route (cover supervisor, unqualified teacher, physics PGCE)",
+      "fit": 0.97,
+      "cv": "General graduate",
+      "why": "\"Four languages\" (ad mentions language)",
+      "angle": "STEM outreach to high-school students; workshop facilitation.",
+      "flags": [
+        "sponsor licence unknown"
+      ],
+      "url": "https://teaching-vacancies.service.gov.uk/jobs/cover-supervisor-harris-academy-billericay-billericay-essex",
+      "url_direct": "https://teaching-vacancies.service.gov.uk/jobs/cover-supervisor-harris-academy-billericay-billericay-essex",
+      "url_linkedin": "",
+      "first_seen": "2026-12-14",
+      "source": "Teaching Vacancies API (DfE)",
+      "ad_read": true,
+      "reviewed": false
+    }
+  ],
+  "deadlines": [
+    {
+      "employer": "University of Edinburgh",
+      "scheme": "Research Assistant",
+      "closes": "2026-12-14"
+    },
+    {
+      "employer": "North Cambridge Academy",
+      "scheme": "Level 1 Teaching Assistant (Maternity Cover)",
+      "closes": "2026-12-14"
+    },
+    {
+      "employer": "Outwood Academy Danum",
+      "scheme": "Advanced Teaching Assistant",
+      "closes": "2026-12-14"
+    },
+    {
+      "employer": "Dale Farm",
+      "scheme": "Laboratory Technician",
+      "closes": "2026-12-15"
+    },
+    {
+      "employer": "Arup",
+      "scheme": "Graduate Water Engineer / Hydraulic modeller ( Water Utilities) - Bristol",
+      "closes": "2026-12-18"
+    },
+    {
+      "employer": "Arup",
+      "scheme": "Graduate Transport Planner",
+      "closes": "2026-12-18"
+    },
+    {
+      "employer": "Arup",
+      "scheme": "Graduate Environmental Consultant -Belfast",
+      "closes": "2026-12-18"
+    },
+    {
+      "employer": "Arup",
+      "scheme": "Graduate Technology Consulting and System Design Consultant",
+      "closes": "2026-12-18"
+    },
+    {
+      "employer": "HR Wallingford",
+      "scheme": "Graduate Software Developer",
+      "closes": "2026-12-18"
+    },
+    {
+      "employer": "Royal Holloway, University of London",
+      "scheme": "Employability Skills Intern (1126-388)",
+      "closes": "2026-12-18"
+    },
+    {
+      "employer": "University of Nottingham",
+      "scheme": "Research Associate / Fellow (Fixed Term) (SCI368126)",
+      "closes": "2026-12-21"
+    },
+    {
+      "employer": "Newcastle University",
+      "scheme": "Laboratory Technician (Anatomy and Clinical Skills)",
+      "closes": "2026-12-22"
+    },
+    {
+      "employer": "Newcastle University",
+      "scheme": "Computational Modelling Engineer (KTP Associate)",
+      "closes": "2026-12-23"
+    }
+  ],
+  "filtered": [],
+  "filtered_more": "",
+  "cv_version": "",
+  "source_health": [
+    {
+      "source": "Reed API",
+      "error": "RuntimeError: REED_API_KEY not set",
+      "days": 61
+    },
+    {
+      "source": "Adzuna API",
+      "error": "RuntimeError: ADZUNA_APP_ID / ADZUNA_APP_KEY not set",
+      "days": 61
+    },
+    {
+      "source": "Microsoft",
+      "error": "SSLError: HTTPSConnectionPool(host='gcsservices.careers.microsoft.com', port=443): Max retries exceeded with url: /searc",
+      "days": 61
+    },
+    {
+      "source": "ORCA Computing",
+      "error": "ConnectionError: HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/b",
+      "days": 61
+    },
+    {
+      "source": "Modo Energy",
+      "error": "ConnectionError: HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/b",
+      "days": 61
+    },
+    {
+      "source": "Open Cosmos",
+      "error": "HTTPError: 404 Client Error: Not Found for url: https://opencosmos-1706113956.teamtailor.com/jobs.rss",
+      "days": 6
+    },
+    {
+      "source": "University of Cambridge",
+      "error": "ConnectionError: HTTPSConnectionPool(host='jobs.cam.ac.uk', port=443): Max retries exceeded with url: /job/?format=rss&u",
+      "days": 61
+    }
+  ],
+  "pipeline": {
+    "ready": {
+      "ready_at": "2026-12-14T06:34:12+00:00",
+      "pending": 6,
+      "ad_text": 5,
+      "gated": 2,
+      "fit_ge_2": 1,
+      "first_seen_days": [
+        "2026-12-14"
+      ],
+      "file": "/Users/danielito/Projects/job-radar/state/pending.jsonl"
+    },
+    "enrich": {
+      "enrich_at": "2026-12-14T06:34:11+00:00",
+      "needed": 3,
+      "seconds": 0,
+      "enriched": 3,
+      "failed": 0,
+      "skipped": 0,
+      "restage_dropped": 0,
+      "linkedin_fetched": 0,
+      "linkedin_blocked": false,
+      "skipped_by_notes": 0,
+      "hosts": {
+        "edzz.fa.em3.oraclecloud.com": {
+          "ok": 1
+        },
+        "leonardocompany.wd3.myworkdayjobs.com": {
+          "ok": 1
+        },
+        "teaching-vacancies.service.gov.uk": {
+          "ok": 1
+        }
+      },
+      "runs": [
+        {
+          "enrich_at": "2026-12-14T06:34:11+00:00",
+          "needed": 3,
+          "seconds": 0,
+          "enriched": 3,
+          "failed": 0,
+          "skipped": 0,
+          "restage_dropped": 0,
+          "linkedin_fetched": 0,
+          "linkedin_blocked": false,
+          "skipped_by_notes": 0,
+          "hosts": {
+            "edzz.fa.em3.oraclecloud.com": {
+              "ok": 1
+            },
+            "leonardocompany.wd3.myworkdayjobs.com": {
+              "ok": 1
+            },
+            "teaching-vacancies.service.gov.uk": {
+              "ok": 1
+            }
+          }
+        }
+      ]
+    }
+  }
+}
