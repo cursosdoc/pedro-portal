@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-14T20:47:13Z",
+ "updated": "2026-12-16T16:14:31Z",
  "days": [
+  {
+   "date": "2026-12-16",
+   "status": "ok",
+   "shown": 23,
+   "top": 1,
+   "ideal": 0,
+   "broad": 1,
+   "kept": 3,
+   "pending": 34,
+   "catch_up": true,
+   "kind": "daily"
+  },
+  {
+   "date": "2026-12-15",
+   "status": "ok",
+   "shown": 50,
+   "top": 0,
+   "ideal": 0,
+   "broad": 1,
+   "kept": 7,
+   "pending": 82,
+   "catch_up": true,
+   "kind": "daily"
+  },
   {
    "date": "2026-12-14",
    "status": "ok",
