@@ -1,0 +1,677 @@
+{
+  "schema": 1,
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T15:35:40+00:00",
+  "status": "ok",
+  "data_refreshed": "2026-12-22",
+  "window_from": "2026-12-17T00:34:13+00:00",
+  "catch_up": true,
+  "days_covered": 6,
+  "first_digest": false,
+  "stats": {
+    "pending": 43,
+    "ad_text": 20,
+    "passed_gates": 9,
+    "kept": 6,
+    "shown": 13,
+    "held_over": 0,
+    "waiting_for_ad": 22,
+    "low": 7,
+    "removed": 1,
+    "excluded": 6,
+    "excluded_location": 0,
+    "excluded_clearance": 1,
+    "dropped": 1,
+    "sources_failed": 26,
+    "top": 1,
+    "check": 0,
+    "high_pay": 0,
+    "ideal": 0,
+    "broad": 1,
+    "startups": 0
+  },
+  "notes": [
+    "1 broad entry-level role (graduate schemes, trainee and entry-level programmes open to many degree backgrounds): see their own section.",
+    "6 excluded, not listed: 1 for seniority or experience (more than 2 years); 4 because they require a PhD; 1 because they need security clearance, UK nationality or UK residency.",
+    "7 unlikely fits (gate, low score or reviewer call) are listed at the bottom with the reason, not hidden.",
+    "Ad text fetched for 13 postings today; LinkedIn paused after 10 (rate limit)",
+    "22 postings wait for their full ad before scoring."
+  ],
+  "items": [
+    {
+      "key": "dcf91ba352afcb46",
+      "dup_keys": [],
+      "section": "top",
+      "sector": "Semiconductors",
+      "stage": "Established",
+      "high_pay": false,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "",
+      "broad": false,
+      "broad_why": "",
+      "title": "Graduate Validation Engineer",
+      "employer": "Cirrus Logic",
+      "hub": "Edinburgh",
+      "closes": "rolling",
+      "type_id": 7,
+      "type_name": "National lab / science graduate scheme",
+      "fit": 4.5,
+      "cv": "Lab and vacuum hardware",
+      "why": "\"Maintained and repaired UHV components (gauges, valves, readouts); helped reassemble and test the ZERNIKELEIF facility\" (ad asks hands on lab measurement and debugging with oscilloscopes and analysers)",
+      "angle": "Bench measurement and debugging habits from rebuilding a UHV ion beam facility, applied to silicon and board validation.",
+      "flags": [
+        "sponsor licence no",
+        "degree: Electronics, Computer Science or related; make the physics link explicit"
+      ],
+      "url": "https://jobs.eu.lever.co/cirrus/7301cd9b-9b8f-4f65-a550-2312f8cd004f",
+      "url_direct": "https://jobs.eu.lever.co/cirrus/7301cd9b-9b8f-4f65-a550-2312f8cd004f",
+      "url_linkedin": "",
+      "first_seen": "2026-12-22",
+      "source": "Cirrus Logic",
+      "ad_read": true,
+      "reviewed": true
+    },
+    {
+      "key": "a3330195ba0ed874",
+      "dup_keys": [],
+      "section": "worth",
+      "sector": "Semiconductors",
+      "stage": "Established",
+      "high_pay": false,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "",
+      "broad": false,
+      "broad_why": "",
+      "title": "Vacuum Etch Engineer",
+      "employer": "Seagate Technology",
+      "hub": "UK (unspecified)",
+      "closes": "rolling",
+      "type_id": 4,
+      "type_name": "Process / R&D engineer, thin films and semiconductors",
+      "fit": 3.94,
+      "cv": "Lab and vacuum hardware",
+      "why": "\"ECRIS source operation, sputter gun\" (ad mentions cleanroom, ion beam, lasers, plasma)",
+      "angle": "Implantation and sputter-gun experience; SRIM-guided process design.",
+      "flags": [
+        "sponsor licence unknown"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4499165960",
+      "url_direct": "",
+      "url_linkedin": "https://www.linkedin.com/jobs/view/4499165960",
+      "first_seen": "2026-12-21",
+      "source": "LinkedIn (JobSpy)",
+      "ad_read": true,
+      "reviewed": false
+    },
+    {
+      "key": "d50285dbda702459",
+      "dup_keys": [],
+      "section": "worth",
+      "sector": "Semiconductors",
+      "stage": "Established",
+      "high_pay": false,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "",
+      "broad": false,
+      "broad_why": "",
+      "title": "Process Development Engineer",
+      "employer": "Diodes Incorporated",
+      "hub": "UK (unspecified)",
+      "closes": "rolling",
+      "type_id": 4,
+      "type_name": "Process / R&D engineer, thin films and semiconductors",
+      "fit": 3.15,
+      "cv": "Lab and vacuum hardware",
+      "why": "\"Xe implantation at multiple incidence angles and energies; SRIM predictive models to guide experimental design\" (ad mentions assembly, experimental, ion implantation)",
+      "angle": "Implantation and sputter-gun experience; SRIM-guided process design.",
+      "flags": [
+        "sponsor licence unknown"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4504139935",
+      "url_direct": "",
+      "url_linkedin": "https://www.linkedin.com/jobs/view/4504139935",
+      "first_seen": "2026-12-21",
+      "source": "LinkedIn (JobSpy)",
+      "ad_read": true,
+      "reviewed": true
+    },
+    {
+      "key": "fee9272816497c6e",
+      "dup_keys": [],
+      "section": "maybe",
+      "sector": "Science publishing",
+      "stage": "Established",
+      "high_pay": false,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "",
+      "broad": false,
+      "broad_why": "",
+      "title": "Subeditor",
+      "employer": "Springer Nature",
+      "hub": "London",
+      "closes": "2027-01-07",
+      "type_id": 29,
+      "type_name": "Scientific editor / publishing / technical writing",
+      "fit": 2.31,
+      "cv": "General graduate",
+      "why": "\"Four languages\" (ad mentions graduate, language)",
+      "angle": "Broad physics/chemistry/biology training; precise writing.",
+      "flags": [
+        "sponsor licence unknown",
+        "fixed-term"
+      ],
+      "url": "https://springernature.wd3.myworkdayjobs.com/en-US/SpringerNatureCareers/job/London/Subeditor_JR106940-1",
+      "url_direct": "https://springernature.wd3.myworkdayjobs.com/en-US/SpringerNatureCareers/job/London/Subeditor_JR106940-1",
+      "url_linkedin": "",
+      "first_seen": "2026-12-22",
+      "source": "Springer Nature",
+      "ad_read": true,
+      "reviewed": false
+    },
+    {
+      "key": "c5ec616ef31677d1",
+      "dup_keys": [],
+      "section": "maybe",
+      "sector": "Materials and batteries",
+      "stage": "Established",
+      "high_pay": false,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "",
+      "broad": false,
+      "broad_why": "",
+      "title": "Polymer Materials Testing Technician",
+      "employer": "Zotefoams",
+      "hub": "London",
+      "closes": "rolling",
+      "type_id": 2,
+      "type_name": "Research / facility technician, experimental officer",
+      "fit": 2.12,
+      "cv": "Lab and vacuum hardware",
+      "why": "\"Xe implantation at multiple incidence angles and energies; SRIM predictive models to guide experimental design\" (ad mentions laboratory, maintain)",
+      "angle": "Hands-on vacuum maintenance and instrument reassembly; comfortable owning shared equipment.",
+      "flags": [
+        "sponsor licence unknown",
+        "asks prior lab testing experience"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4502168314",
+      "url_direct": "",
+      "url_linkedin": "https://www.linkedin.com/jobs/view/4502168314",
+      "first_seen": "2026-12-21",
+      "source": "LinkedIn (JobSpy)",
+      "ad_read": true,
+      "reviewed": true
+    },
+    {
+      "key": "ffc52b5bff26c837",
+      "dup_keys": [],
+      "section": "broad",
+      "sector": "Aerospace",
+      "stage": "Established",
+      "high_pay": false,
+      "pay": "£31,000",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "",
+      "broad": true,
+      "broad_why": "Two year technology graduate programme open to STEM degrees",
+      "title": "GKN Aerospace Global Graduate Programme - Technology",
+      "employer": "GKN Aerospace",
+      "hub": "Bristol-Bath",
+      "closes": "rolling",
+      "type_id": 7,
+      "type_name": "National lab / science graduate scheme",
+      "fit": 1.94,
+      "cv": "General graduate",
+      "why": "\"Three self-directed 2026 technical projects with public code\" and \"Selective research master (up to 12 students/year)\"",
+      "angle": "A physics research master who picks up a new technical domain fast, keen to learn aerospace manufacturing technology through rotations.",
+      "flags": [
+        "sponsor licence unknown",
+        "2:1 requested (quote UK ENIC comparability)",
+        "£31,000"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4502307403",
+      "url_direct": "",
+      "url_linkedin": "https://www.linkedin.com/jobs/view/4502307403",
+      "first_seen": "2026-12-21",
+      "source": "LinkedIn (JobSpy)",
+      "ad_read": true,
+      "reviewed": true
+    },
+    {
+      "key": "7e453391fd9a5710",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "Semiconductors",
+      "stage": "Established",
+      "high_pay": false,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "degree discipline not accepted",
+      "broad": false,
+      "broad_why": "",
+      "title": "Graduate Validation and Characterization Engineer",
+      "employer": "Cirrus Logic",
+      "hub": "Edinburgh",
+      "closes": "rolling",
+      "type_id": 5,
+      "type_name": "Materials / characterisation scientist (industry)",
+      "fit": 4.19,
+      "cv": "Data and machine learning",
+      "why": "\"Acoustic bird/bat classifier (Random Forest on mel spectrograms, 78%, 6 species) fused with radar altitude for wind-turbine collision risk; ~60% fewer false alerts (github.com/pf-oc/acoustic-wildlife-classifier)\" (ad mentions audio, data analysis, python, signal processing)",
+      "angle": "Synthesis-to-measurement loop on 2D materials (exfoliation, spray-coating, AFM/STM, UV-Vis, FT-IR).",
+      "flags": [
+        "sponsor licence no"
+      ],
+      "url": "https://jobs.eu.lever.co/cirrus/1b7044f3-1e80-4ac2-9467-b75ed401f095",
+      "url_direct": "https://jobs.eu.lever.co/cirrus/1b7044f3-1e80-4ac2-9467-b75ed401f095",
+      "url_linkedin": "",
+      "first_seen": "2026-12-22",
+      "source": "Cirrus Logic",
+      "ad_read": true,
+      "reviewed": false
+    },
+    {
+      "key": "cf6f54451eb23adb",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "University",
+      "stage": "Public and academic",
+      "high_pay": false,
+      "pay": "£42,505 - £47,213 per annum",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "reviewer: degree in engineering or HNC in mechanical engineering; extensive workshop and wind tunnel skills asked",
+      "broad": false,
+      "broad_why": "",
+      "title": "Wind Tunnel Research Engineer",
+      "employer": "Imperial College London",
+      "hub": "London",
+      "closes": "2027-01-15",
+      "type_id": 1,
+      "type_name": "Research assistant (no PhD)",
+      "fit": 3.38,
+      "cv": "Modelling and simulation",
+      "why": "\"Inkjet process simulator: droplet flight (Schiller-Naumann drag, Monte Carlo nozzle variation), impact/spreading (Pasandideh-Fard), fixation (Antoine evaporation, latex film formation); operating-window maps (github.com/pf-oc/inkjet-process-sim)\" (ad mentions fluid dynamics, matlab, model)",
+      "angle": "Lab independence from the first semester; rebuilt and extended a UHV ion-beam facility.",
+      "flags": [
+        "sponsor licence unknown",
+        "£42,505 - £47,213 per annum"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4504101432",
+      "url_direct": "",
+      "url_linkedin": "https://www.linkedin.com/jobs/view/4504101432",
+      "first_seen": "2026-12-21",
+      "source": "LinkedIn (JobSpy)",
+      "ad_read": true,
+      "reviewed": true
+    },
+    {
+      "key": "6e6ca28dba743a4a",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "Instruments and vacuum",
+      "stage": "Established",
+      "high_pay": false,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "reviewer: microbiology degree asked; QC lab role off profile",
+      "broad": false,
+      "broad_why": "",
+      "title": "QC Technician (Maternity Cover)",
+      "employer": "Thermo Fisher Scientific",
+      "hub": "Bristol-Bath",
+      "closes": "rolling",
+      "type_id": 2,
+      "type_name": "Research / facility technician, experimental officer",
+      "fit": 2.31,
+      "cv": "Lab and vacuum hardware",
+      "why": "\"Xe implantation at multiple incidence angles and energies; SRIM predictive models to guide experimental design\" (ad mentions cleanroom, laboratory)",
+      "angle": "Hands-on vacuum maintenance and instrument reassembly; comfortable owning shared equipment.",
+      "flags": [
+        "sponsor licence unknown",
+        "fixed-term"
+      ],
+      "url": "https://jsv3.recruitics.com/redirect?rx_cid=3436&rx_jobId=R-01379575&rx_url=https%3A%2F%2Fjobs.thermofisher.com%2Fglobal%2Fen%2Fjob%2FR-01379575%2FQC-Technician-Maternity-Cover%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D123525%26rx_id%3D93f442a2-fd7e-11f1-8aa8-2716395ff32d%26rx_job%3DR-01379575%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261222T060408Z%26rx_vp%3Dcpc%26utm_medium%3Dppc%26utm_source%3Drecruitics_indeedorganic",
+      "url_direct": "https://jsv3.recruitics.com/redirect?rx_cid=3436&rx_jobId=R-01379575&rx_url=https%3A%2F%2Fjobs.thermofisher.com%2Fglobal%2Fen%2Fjob%2FR-01379575%2FQC-Technician-Maternity-Cover%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D123525%26rx_id%3D93f442a2-fd7e-11f1-8aa8-2716395ff32d%26rx_job%3DR-01379575%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261222T060408Z%26rx_vp%3Dcpc%26utm_medium%3Dppc%26utm_source%3Drecruitics_indeedorganic",
+      "url_linkedin": "",
+      "first_seen": "2026-12-22",
+      "source": "Indeed UK (JobSpy)",
+      "ad_read": true,
+      "reviewed": true
+    },
+    {
+      "key": "0642c28e5e143280",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "NHS",
+      "stage": "Public and academic",
+      "high_pay": false,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "low fit score",
+      "broad": false,
+      "broad_why": "",
+      "title": "Aseptic Pharmacy Technician or Science Manufacturing Technician",
+      "employer": "Bradford Teaching Hospitals NHS Foundation Trust",
+      "hub": "Yorkshire",
+      "closes": "rolling",
+      "type_id": 2,
+      "type_name": "Research / facility technician, experimental officer",
+      "fit": 1.8,
+      "cv": "Lab and vacuum hardware",
+      "why": "\"Maintained and repaired UHV components (gauges, valves, readouts); helped reassemble and test the ZERNIKELEIF facility\" (ad mentions assemble, cleanroom, maintain)",
+      "angle": "Hands-on vacuum maintenance and instrument reassembly; comfortable owning shared equipment.",
+      "flags": [
+        "sponsor licence no"
+      ],
+      "url": "http://www.healthjobsuk.com/vacancy/8466397?ref=Indeed",
+      "url_direct": "http://www.healthjobsuk.com/vacancy/8466397?ref=Indeed",
+      "url_linkedin": "",
+      "first_seen": "2026-12-22",
+      "source": "Indeed UK (JobSpy)",
+      "ad_read": true,
+      "reviewed": false
+    },
+    {
+      "key": "1e2a8bc3c63e579d",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "Tech consultancy",
+      "stage": "Established",
+      "high_pay": false,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "degree discipline not accepted",
+      "broad": false,
+      "broad_why": "",
+      "title": "Product Design Consultant - Human Factors",
+      "employer": "Sagentia / Science Group",
+      "hub": "Cambridge",
+      "closes": "rolling",
+      "type_id": 16,
+      "type_name": "Technical consultant (engineering / technology consultancy)",
+      "fit": 1.26,
+      "cv": "Lab and vacuum hardware",
+      "why": "\"Xe implantation at multiple incidence angles and energies; SRIM predictive models to guide experimental design\" (ad mentions assembly, hands-on)",
+      "angle": "Breadth across hardware, simulation and ML; takes a problem from model to measurement.",
+      "flags": [
+        "sponsor licence unknown",
+        "2.1 requested (quote UK ENIC comparability)"
+      ],
+      "url": "https://careers.sagentia.com/en/postings/628a67af-1caf-4d3e-8298-0ae45dcaae91",
+      "url_direct": "https://careers.sagentia.com/en/postings/628a67af-1caf-4d3e-8298-0ae45dcaae91",
+      "url_linkedin": "",
+      "first_seen": "2026-12-22",
+      "source": "Sagentia / Science Group",
+      "ad_read": true,
+      "reviewed": false
+    },
+    {
+      "key": "a4fe6f6bb69f685c",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "Instruments and vacuum",
+      "stage": "Established",
+      "high_pay": false,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "low fit score",
+      "broad": false,
+      "broad_why": "",
+      "title": "Protein Research Scientist - Protein and Cell Science - Client-dedicated",
+      "employer": "Thermo Fisher Scientific (Surface Analysis)",
+      "hub": "Thames Valley",
+      "closes": "rolling",
+      "type_id": 1,
+      "type_name": "Research assistant (no PhD)",
+      "fit": 0.96,
+      "cv": "Lab and vacuum hardware",
+      "why": "\"Xe implantation at multiple incidence angles and energies; SRIM predictive models to guide experimental design\" (ad mentions laboratory, maintain)",
+      "angle": "Lab independence from the first semester; rebuilt and extended a UHV ion-beam facility.",
+      "flags": [
+        "sponsor licence unknown"
+      ],
+      "url": "https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Stevenage-United-Kingdom/Protein-Research-Scientist---Protein-and-Cell-Science---Client-dedicated_R-01380025",
+      "url_direct": "https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Stevenage-United-Kingdom/Protein-Research-Scientist---Protein-and-Cell-Science---Client-dedicated_R-01380025",
+      "url_linkedin": "",
+      "first_seen": "2026-12-22",
+      "source": "Thermo Fisher Scientific (Surface Analysis)",
+      "ad_read": true,
+      "reviewed": false
+    },
+    {
+      "key": "94fed3d4464eecac",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "Other",
+      "stage": "Unknown",
+      "high_pay": false,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "low fit score",
+      "broad": false,
+      "broad_why": "",
+      "title": "Materials Engineer - Forming & Manufacturing",
+      "employer": "Constellium",
+      "hub": "London",
+      "closes": "rolling",
+      "type_id": 5,
+      "type_name": "Materials / characterisation scientist (industry)",
+      "fit": 0.62,
+      "cv": "Data and machine learning",
+      "why": "\"Spiking neural networks in Google JAX (CUBA-LIF, ferroelectric FeLIF); revised training method; 3x accuracy on SHD\" (ad mentions data analysis)",
+      "angle": "Synthesis-to-measurement loop on 2D materials (exfoliation, spray-coating, AFM/STM, UV-Vis, FT-IR).",
+      "flags": [
+        "sponsor licence unknown"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4503728513",
+      "url_direct": "",
+      "url_linkedin": "https://www.linkedin.com/jobs/view/4503728513",
+      "first_seen": "2026-12-21",
+      "source": "LinkedIn (JobSpy)",
+      "ad_read": true,
+      "reviewed": false
+    }
+  ],
+  "deadlines": [
+    {
+      "employer": "Newcastle University",
+      "scheme": "Laboratory Technician (Anatomy and Clinical Skills)",
+      "closes": "2026-12-22"
+    },
+    {
+      "employer": "Newcastle University",
+      "scheme": "Computational Modelling Engineer (KTP Associate)",
+      "closes": "2026-12-23"
+    },
+    {
+      "employer": "Lumentum UK",
+      "scheme": "Shift Process Engineer",
+      "closes": "2026-12-31"
+    },
+    {
+      "employer": "Atlas Copco Group",
+      "scheme": "Edwards Evolve - Global Procurement & Supply Chain Graduate Programme - UK",
+      "closes": "2026-12-31"
+    },
+    {
+      "employer": "Charlestown Community Primary School",
+      "scheme": "Teaching Assistant Level 1 - SEN 32 Hours",
+      "closes": "2026-12-31"
+    },
+    {
+      "employer": "Physicsworldjobs",
+      "scheme": "Fraunhofer UK Research Ltd: Graduate Photonics Engineer",
+      "closes": "2027-01-03"
+    },
+    {
+      "employer": "Bletchingley Village Primary School & Nursery",
+      "scheme": "Teaching Assistant",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "University of St Andrews",
+      "scheme": "Technician (Research and Teaching) - TG1364",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "Harris Academy South Norwood",
+      "scheme": "Higher Level Teaching Assistant",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "Chislehurst School for Girls",
+      "scheme": "​Higher Level Teaching Assistant -  ​English, Maths and/or Science",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "Ark St Alban's Academy",
+      "scheme": "Graduate Teaching Assistant",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "Harris Academy Billericay",
+      "scheme": "Graduate Maths Tutor",
+      "closes": "2027-01-04"
+    }
+  ],
+  "filtered": [
+    {
+      "title": "QC Technician (Maternity Cover)",
+      "employer": "Thermo Fisher Scientific (Surface Analysis)",
+      "reason": "exact duplicate of QC Technician (Maternity Cover), Thermo Fisher Scientific"
+    }
+  ],
+  "filtered_more": "",
+  "cv_version": "3 of the 3 strongest matches suit the lab and vacuum hardware CV. Lead it with: Maintained and repaired UHV components (gauges, valves, readouts); Designed and implemented a dual-beam setup by integrating a secondary ion source into the main chamber.",
+  "source_health": [
+    {
+      "source": "Reed API",
+      "error": "RuntimeError: REED_API_KEY not set",
+      "days": 66
+    },
+    {
+      "source": "Adzuna API",
+      "error": "RuntimeError: ADZUNA_APP_ID / ADZUNA_APP_KEY not set",
+      "days": 66
+    },
+    {
+      "source": "Microsoft",
+      "error": "ConnectionError: HTTPSConnectionPool(host='gcsservices.careers.microsoft.com', port=443): Max retries exceeded with url:",
+      "days": 66
+    },
+    {
+      "source": "ORCA Computing",
+      "error": "ConnectionError: HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/b",
+      "days": 66
+    },
+    {
+      "source": "Infleqtion UK",
+      "error": "HTTPError: 404 Client Error: Not Found for url: https://apply.workable.com/api/v1/widget/accounts/coldquanta?details=tru",
+      "days": 3
+    },
+    {
+      "source": "Modo Energy",
+      "error": "ConnectionError: HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/b",
+      "days": 66
+    },
+    {
+      "source": "Open Cosmos",
+      "error": "HTTPError: 404 Client Error: Not Found for url: https://opencosmos-1706113956.teamtailor.com/jobs.rss",
+      "days": 11
+    },
+    {
+      "source": "University of Cambridge",
+      "error": "ConnectionError: HTTPSConnectionPool(host='jobs.cam.ac.uk', port=443): Max retries exceeded with url: /job/?format=rss&u",
+      "days": 66
+    }
+  ],
+  "pipeline": {
+    "ready": {
+      "ready_at": "2026-12-22T09:27:26+00:00",
+      "pending": 43,
+      "ad_text": 20,
+      "gated": 4,
+      "fit_ge_2": 19,
+      "first_seen_days": [
+        "2026-12-21",
+        "2026-12-22"
+      ],
+      "file": "/Users/danielito/Projects/job-radar/state/pending.jsonl"
+    },
+    "enrich": {
+      "enrich_at": "2026-12-22T08:38:24+00:00",
+      "needed": 36,
+      "seconds": 2940,
+      "enriched": 13,
+      "failed": 0,
+      "skipped": 23,
+      "restage_dropped": 1,
+      "linkedin_fetched": 10,
+      "linkedin_blocked": true,
+      "skipped_by_notes": 0,
+      "hosts": {
+        "frontiereconomics.wd3.myworkdayjobs.com": {
+          "ok": 1
+        },
+        "linkedin.com": {
+          "ok": 9,
+          "429": 1,
+          "linkedin": 22
+        },
+        "springernature.wd3.myworkdayjobs.com": {
+          "ok": 1
+        },
+        "thermofisher.wd5.myworkdayjobs.com": {
+          "ok": 2
+        }
+      },
+      "runs": [
+        {
+          "enrich_at": "2026-12-22T08:38:24+00:00",
+          "needed": 36,
+          "seconds": 2940,
+          "enriched": 13,
+          "failed": 0,
+          "skipped": 23,
+          "restage_dropped": 1,
+          "linkedin_fetched": 10,
+          "linkedin_blocked": true,
+          "skipped_by_notes": 0,
+          "hosts": {
+            "frontiereconomics.wd3.myworkdayjobs.com": {
+              "ok": 1
+            },
+            "linkedin.com": {
+              "ok": 9,
+              "429": 1,
+              "linkedin": 22
+            },
+            "springernature.wd3.myworkdayjobs.com": {
+              "ok": 1
+            },
+            "thermofisher.wd5.myworkdayjobs.com": {
+              "ok": 2
+            }
+          }
+        }
+      ]
+    }
+  }
+}
