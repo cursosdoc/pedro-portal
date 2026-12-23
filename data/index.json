@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-23T17:23:48Z",
+ "updated": "2026-12-23T18:23:54Z",
  "days": [
   {
    "date": "2026-12-23",
    "status": "ok",
-   "shown": 91,
-   "top": 4,
+   "shown": 82,
+   "top": 2,
    "ideal": 0,
    "broad": 3,
-   "kept": 32,
+   "kept": 20,
    "pending": 129,
    "catch_up": true,
    "kind": "daily"
