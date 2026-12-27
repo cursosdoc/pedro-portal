@@ -1,0 +1,626 @@
+{
+  "schema": 1,
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T18:05:43+00:00",
+  "status": "ok",
+  "data_refreshed": "2026-12-27",
+  "window_from": "2026-12-25T00:46:52+00:00",
+  "catch_up": true,
+  "days_covered": 3,
+  "first_digest": false,
+  "stats": {
+    "pending": 24,
+    "ad_text": 24,
+    "passed_gates": 7,
+    "kept": 2,
+    "shown": 10,
+    "held_over": 0,
+    "waiting_for_ad": 0,
+    "low": 8,
+    "removed": 0,
+    "excluded": 10,
+    "excluded_location": 0,
+    "excluded_clearance": 1,
+    "dropped": 0,
+    "sources_failed": 44,
+    "top": 0,
+    "check": 0,
+    "high_pay": 3,
+    "ideal": 0,
+    "broad": 0,
+    "startups": 0
+  },
+  "notes": [
+    "10 excluded, not listed: 5 for seniority or experience (more than 2 years); 4 because they require a PhD; 1 because they need security clearance, UK nationality or UK residency.",
+    "8 unlikely fits (gate, low score or reviewer call) are listed at the bottom with the reason, not hidden.",
+    "Three batches merged: postings from the 25 Dec poll (the 26 Dec poll had no network), a catch up poll at 02:00 UTC on 27 Dec, and the regular 27 Dec morning poll (105 of 149 sources ok).",
+    "Ad text fetched for 10 postings today"
+  ],
+  "items": [
+    {
+      "key": "16be601623f399de",
+      "dup_keys": [],
+      "section": "worth",
+      "sector": "Engineering consultancy",
+      "stage": "Established",
+      "high_pay": false,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "",
+      "broad": false,
+      "broad_why": "",
+      "title": "Trainee Acoustic Consultant",
+      "employer": "Adnitt Acoustics",
+      "hub": "UK (unspecified)",
+      "closes": "rolling",
+      "type_id": 15,
+      "type_name": "Renewables / environmental analytics",
+      "fit": 3.9,
+      "cv": "Data and machine learning",
+      "why": "Physics accepted for a two year trainee contract in noise and vibration measurement; evidence: \"Acoustic bird/bat classifier (Random Forest on mel spectrograms, 78%, 6 species) fused with radar altitude for wind-turbine collision risk\"",
+      "angle": "Physics MSc who already built an acoustic signal pipeline from mel spectrograms and wants to turn it into IOA trained field measurement.",
+      "flags": [
+        "sponsor licence unknown",
+        "dated 2026-12-24, first seen 2026-12-27; may be an older ad",
+        "employee owned consultancy, Surbiton; IOA Diploma sponsored"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4503865913",
+      "url_direct": "",
+      "url_linkedin": "https://www.linkedin.com/jobs/view/4503865913",
+      "first_seen": "2026-12-27",
+      "source": "LinkedIn (JobSpy)",
+      "ad_read": true,
+      "reviewed": true
+    },
+    {
+      "key": "87428509d37b27c6",
+      "dup_keys": [],
+      "section": "worth",
+      "sector": "Other",
+      "stage": "Unknown",
+      "high_pay": false,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "",
+      "broad": false,
+      "broad_why": "",
+      "title": "Junior Scientist",
+      "employer": "CHEManager International",
+      "hub": "Cambridge",
+      "closes": "rolling",
+      "type_id": 5,
+      "type_name": "Materials / characterisation scientist (industry)",
+      "fit": 3.0,
+      "cv": "Nanomaterials",
+      "why": "Junior lab scientist for recent graduates, physics and materials science accepted; evidence: \"Graphene by electrochemical exfoliation; UV-Vis and AFM characterisation\"",
+      "angle": "Hands-on materials characterisation background ready to apply to hair fibre and thermal performance testing.",
+      "flags": [
+        "sponsor licence unknown",
+        "relayed by CHEManager International; employer is ghd (Wella Company), Cambridge R&D"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4505503323",
+      "url_direct": "",
+      "url_linkedin": "https://www.linkedin.com/jobs/view/4505503323",
+      "first_seen": "2026-12-27",
+      "source": "LinkedIn (JobSpy)",
+      "ad_read": true,
+      "reviewed": true
+    },
+    {
+      "key": "1f3e98764e8f62e2",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "Other",
+      "stage": "Unknown",
+      "high_pay": false,
+      "pay": "£27,000",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "degree discipline not accepted",
+      "broad": false,
+      "broad_why": "",
+      "title": "Production Technician - Enhanced Compounding Night Shift",
+      "employer": "Baxter",
+      "hub": "UK (unspecified)",
+      "closes": "rolling",
+      "type_id": 2,
+      "type_name": "Research / facility technician, experimental officer",
+      "fit": 2.08,
+      "cv": "Lab and vacuum hardware",
+      "why": "\"Maintained and repaired UHV components (gauges, valves, readouts); helped reassemble and test the ZERNIKELEIF facility\" (ad mentions cleanroom, maintain)",
+      "angle": "Hands-on vacuum maintenance and instrument reassembly; comfortable owning shared equipment.",
+      "flags": [
+        "sponsor licence unknown",
+        "£27,000",
+        "dated 2026-12-24, first seen 2026-12-27; may be an older ad"
+      ],
+      "url": "https://jobs.baxter.com/en/job/thetford/production-technician-enhanced-compounding-night-shift/152/105006338160",
+      "url_direct": "https://jobs.baxter.com/en/job/thetford/production-technician-enhanced-compounding-night-shift/152/105006338160",
+      "url_linkedin": "",
+      "first_seen": "2026-12-27",
+      "source": "Indeed UK (JobSpy)",
+      "ad_read": true,
+      "reviewed": false
+    },
+    {
+      "key": "b43d49efb1686254",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "Teaching",
+      "stage": "Public and academic",
+      "high_pay": false,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "low fit score",
+      "broad": false,
+      "broad_why": "",
+      "title": "Animal Management Technician",
+      "employer": "East Surrey College",
+      "hub": "Surrey-Sussex",
+      "closes": "2027-01-10",
+      "type_id": 2,
+      "type_name": "Research / facility technician, experimental officer",
+      "fit": 1.47,
+      "cv": "Lab and vacuum hardware",
+      "why": "\"Maintained and repaired UHV components (gauges, valves, readouts); helped reassemble and test the ZERNIKELEIF facility\" (ad mentions maintain)",
+      "angle": "Hands-on vacuum maintenance and instrument reassembly; comfortable owning shared equipment.",
+      "flags": [
+        "sponsor licence unknown"
+      ],
+      "url": "https://teaching-vacancies.service.gov.uk/jobs/animal-management-technician",
+      "url_direct": "https://teaching-vacancies.service.gov.uk/jobs/animal-management-technician",
+      "url_linkedin": "",
+      "first_seen": "2026-12-27",
+      "source": "Teaching Vacancies API (DfE)",
+      "ad_read": true,
+      "reviewed": false
+    },
+    {
+      "key": "e70c32b4aec34354",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "Hedge fund",
+      "stage": "Established",
+      "high_pay": true,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "reviewer: internship for current undergraduate, MS or doctoral candidates",
+      "broad": false,
+      "broad_why": "",
+      "title": "Quantitative Researcher Intern",
+      "employer": "Point72",
+      "hub": "London",
+      "closes": "rolling",
+      "type_id": 17,
+      "type_name": "Quant research / trading (graduate or intern)",
+      "fit": 1.4,
+      "cv": "General graduate",
+      "why": "\"Selective research master (up to 12 students/year), Holland and TopMaster scholarships\" (ad mentions graduate, quantitative)",
+      "angle": "Hypothesis, model, measured result; Monte Carlo and noise modelling; JAX.",
+      "flags": [
+        "sponsor licence unknown",
+        "PhD desirable",
+        "dated 2026-12-24, first seen 2026-12-27; may be an older ad"
+      ],
+      "url": "https://careers.point72.com/CSJobDetail?jobName=quantitative-researcher-intern&jobCode=CSS-0015701&location=London%20%7C%20Hong%20Kong%20%7C%20Paris&locale=English&retURL=/CSCareerSearch",
+      "url_direct": "https://careers.point72.com/CSJobDetail?jobName=quantitative-researcher-intern&jobCode=CSS-0015701&location=London%20%7C%20Hong%20Kong%20%7C%20Paris&locale=English&retURL=/CSCareerSearch",
+      "url_linkedin": "",
+      "first_seen": "2026-12-27",
+      "source": "Kadoa Quant Jobs",
+      "ad_read": true,
+      "reviewed": true
+    },
+    {
+      "key": "bd19f08fd144d23e",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "Teaching",
+      "stage": "Public and academic",
+      "high_pay": false,
+      "pay": "£26,168",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "low fit score",
+      "broad": false,
+      "broad_why": "",
+      "title": "Teaching Assistant",
+      "employer": "Fleetdown Primary Academy",
+      "hub": "UK (unspecified)",
+      "closes": "2027-01-15",
+      "type_id": 25,
+      "type_name": "Teaching route (cover supervisor, unqualified teacher, physics PGCE)",
+      "fit": 1.4,
+      "cv": "General graduate",
+      "why": "\"IT support lead for an accounting firm's COVID-19 move to digital operations; ran user workshops\" (ad mentions teaching)",
+      "angle": "STEM outreach to high-school students; workshop facilitation.",
+      "flags": [
+        "sponsor licence unknown",
+        "£26,168",
+        "dated 2026-12-24, first seen 2026-12-25; may be an older ad"
+      ],
+      "url": "https://teaching-vacancies.service.gov.uk/jobs/teaching-assistant-05fd1018-cae1-438e-9718-2621dbd43ad7",
+      "url_direct": "https://teaching-vacancies.service.gov.uk/jobs/teaching-assistant-05fd1018-cae1-438e-9718-2621dbd43ad7",
+      "url_linkedin": "",
+      "first_seen": "2026-12-25",
+      "source": "Teaching Vacancies API (DfE)",
+      "ad_read": true,
+      "reviewed": false
+    },
+    {
+      "key": "06dd2c7dbfa150ff",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "Hedge fund",
+      "stage": "Established",
+      "high_pay": true,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "low fit score",
+      "broad": false,
+      "broad_why": "",
+      "title": "Data Analyst",
+      "employer": "Schonfeld",
+      "hub": "London",
+      "closes": "rolling",
+      "type_id": 12,
+      "type_name": "Graduate data scientist (scientific data)",
+      "fit": 1.38,
+      "cv": "Data and machine learning",
+      "why": "\"Spiking neural networks in Google JAX (CUBA-LIF, ferroelectric FeLIF); revised training method; 3x accuracy on SHD\" (ad mentions data analyst, python, statistical)",
+      "angle": "Three end-to-end data projects with measured results (calibration, classifier, SNN training).",
+      "flags": [
+        "sponsor licence unknown",
+        "dated 2026-12-23, first seen 2026-12-25; may be an older ad"
+      ],
+      "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8511405",
+      "url_direct": "https://job-boards.greenhouse.io/schonfeld/jobs/8511405",
+      "url_linkedin": "",
+      "first_seen": "2026-12-25",
+      "source": "Kadoa Quant Jobs",
+      "ad_read": true,
+      "reviewed": false
+    },
+    {
+      "key": "8aa8728c9668c453",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "Hedge fund",
+      "stage": "Established",
+      "high_pay": true,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "low fit score",
+      "broad": false,
+      "broad_why": "",
+      "title": "Business Analyst",
+      "employer": "Schonfeld",
+      "hub": "London",
+      "closes": "rolling",
+      "type_id": 19,
+      "type_name": "Strategy / economics / energy consulting graduate",
+      "fit": 1.36,
+      "cv": "General graduate",
+      "why": "\"Three self-directed 2026 technical projects with public code\" (ad mentions consulting, quantitative)",
+      "angle": "Structured problem solving from research; energy and climate projects.",
+      "flags": [
+        "sponsor licence unknown",
+        "dated 2026-12-23, first seen 2026-12-25; may be an older ad"
+      ],
+      "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8511389",
+      "url_direct": "https://job-boards.greenhouse.io/schonfeld/jobs/8511389",
+      "url_linkedin": "",
+      "first_seen": "2026-12-25",
+      "source": "Kadoa Quant Jobs",
+      "ad_read": true,
+      "reviewed": false
+    },
+    {
+      "key": "aa045a93eb87457b",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "Teaching",
+      "stage": "Public and academic",
+      "high_pay": false,
+      "pay": "£32,112 - £36,015",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "low fit score",
+      "broad": false,
+      "broad_why": "",
+      "title": "HL Teaching Assistant",
+      "employer": "Ark Evelyn Grace Academy",
+      "hub": "London",
+      "closes": "2027-12-25",
+      "type_id": 25,
+      "type_name": "Teaching route (cover supervisor, unqualified teacher, physics PGCE)",
+      "fit": 0.93,
+      "cv": "General graduate",
+      "why": "\"Science outreach presenter to high-school students; symposium co-organiser\" (ad mentions teaching)",
+      "angle": "STEM outreach to high-school students; workshop facilitation.",
+      "flags": [
+        "sponsor licence unknown",
+        "fixed-term",
+        "£32,112 - £36,015",
+        "dated 2026-12-22, first seen 2026-12-25; may be an older ad"
+      ],
+      "url": "https://teaching-vacancies.service.gov.uk/jobs/hl-teaching-assistant-ark-evelyn-grace-academy",
+      "url_direct": "https://teaching-vacancies.service.gov.uk/jobs/hl-teaching-assistant-ark-evelyn-grace-academy",
+      "url_linkedin": "",
+      "first_seen": "2026-12-25",
+      "source": "Teaching Vacancies API (DfE)",
+      "ad_read": true,
+      "reviewed": false
+    },
+    {
+      "key": "8e81354a71ceb2b2",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "Energy and climate",
+      "stage": "Established",
+      "high_pay": false,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "reviewer: internship for current Bachelor's or Master's students",
+      "broad": false,
+      "broad_why": "",
+      "title": "Geothermal Research Intern (12 months)",
+      "employer": "SLB",
+      "hub": "Cambridge",
+      "closes": "rolling",
+      "type_id": 31,
+      "type_name": "Broad graduate / entry-level programme (any STEM background)",
+      "fit": 3.75,
+      "cv": "Modelling and simulation",
+      "why": "\"Inkjet process simulator: droplet flight (Schiller-Naumann drag, Monte Carlo nozzle variation), impact/spreading (Pasandideh-Fard), fixation (Antoine evaporation, latex film formation); operating-window maps (github.com/pf-oc/inkjet-process-sim)\" (ad mentions heat transfer, modelling, numerical, python)",
+      "angle": "Physics MSc with analytical, modelling and programming depth; learns new domains fast and wants a structured entry route.",
+      "flags": [
+        "sponsor licence unknown",
+        "dated 2026-12-24, first seen 2026-12-27; may be an older ad"
+      ],
+      "url": "https://www.linkedin.com/jobs/view/4504212908",
+      "url_direct": "",
+      "url_linkedin": "https://www.linkedin.com/jobs/view/4504212908",
+      "first_seen": "2026-12-27",
+      "source": "LinkedIn (JobSpy)",
+      "ad_read": true,
+      "reviewed": true
+    }
+  ],
+  "deadlines": [
+    {
+      "employer": "Lumentum UK",
+      "scheme": "Shift Process Engineer",
+      "closes": "2026-12-31"
+    },
+    {
+      "employer": "Atlas Copco Group",
+      "scheme": "Edwards Evolve - Global Procurement & Supply Chain Graduate Programme - UK",
+      "closes": "2026-12-31"
+    },
+    {
+      "employer": "Charlestown Community Primary School",
+      "scheme": "Teaching Assistant Level 1 - SEN 32 Hours",
+      "closes": "2026-12-31"
+    },
+    {
+      "employer": "Physicsworldjobs",
+      "scheme": "Fraunhofer UK Research Ltd: Graduate Photonics Engineer",
+      "closes": "2027-01-03"
+    },
+    {
+      "employer": "Bletchingley Village Primary School & Nursery",
+      "scheme": "Teaching Assistant",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "University of St Andrews",
+      "scheme": "Technician (Research and Teaching) - TG1364",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "Harris Academy South Norwood",
+      "scheme": "Higher Level Teaching Assistant",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "Chislehurst School for Girls",
+      "scheme": "​Higher Level Teaching Assistant -  ​English, Maths and/or Science",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "Ark St Alban's Academy",
+      "scheme": "Graduate Teaching Assistant",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "Harris Academy Billericay",
+      "scheme": "Graduate Maths Tutor",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "Morley College London",
+      "scheme": "IT Technician - (3 Months Fixed Term Contract)",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "Morley College London",
+      "scheme": "Science Lab Technician / Demonstrator (0.3443 FTE)",
+      "closes": "2027-01-05"
+    },
+    {
+      "employer": "Binnies",
+      "scheme": "Graduate Flood and Coastal Consultant",
+      "closes": "2027-01-06"
+    },
+    {
+      "employer": "Canary Wharf Secondary",
+      "scheme": "Science Technician",
+      "closes": "2027-01-06"
+    },
+    {
+      "employer": "University of Leeds",
+      "scheme": "Knowledge Transfer Data Scientist (KTP Associate) (CSRIS1410)",
+      "closes": "2027-01-06"
+    },
+    {
+      "employer": "Springer Nature",
+      "scheme": "Subeditor",
+      "closes": "2027-01-07"
+    },
+    {
+      "employer": "Physicsworldjobs",
+      "scheme": "ELI Beamlines (ELI ERIC): Data Engineer (343)",
+      "closes": "2027-01-08"
+    },
+    {
+      "employer": "Egis Group",
+      "scheme": "Intern Aviation Consultant",
+      "closes": "2027-01-08"
+    },
+    {
+      "employer": "Nower Hill High School",
+      "scheme": "Science Technician",
+      "closes": "2027-01-08"
+    },
+    {
+      "employer": "University of Birmingham",
+      "scheme": "Electronic Teaching Support Technician - Engineering, Engineering and Physical Sciences - 52952 - Grade 5",
+      "closes": "2027-01-10"
+    }
+  ],
+  "filtered": [],
+  "filtered_more": "",
+  "cv_version": "",
+  "source_health": [
+    {
+      "source": "Reed API",
+      "error": "RuntimeError: REED_API_KEY not set",
+      "days": 72
+    },
+    {
+      "source": "Adzuna API",
+      "error": "RuntimeError: ADZUNA_APP_ID / ADZUNA_APP_KEY not set",
+      "days": 72
+    },
+    {
+      "source": "Microsoft",
+      "error": "SSLError: HTTPSConnectionPool(host='gcsservices.careers.microsoft.com', port=443): Max retries exceeded with url: /searc",
+      "days": 72
+    },
+    {
+      "source": "ORCA Computing",
+      "error": "ConnectionError: HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/b",
+      "days": 72
+    },
+    {
+      "source": "Infleqtion UK",
+      "error": "HTTPError: 404 Client Error: Not Found for url: https://apply.workable.com/api/v1/widget/accounts/coldquanta?details=tru",
+      "days": 9
+    },
+    {
+      "source": "Modo Energy",
+      "error": "ConnectionError: HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/b",
+      "days": 72
+    },
+    {
+      "source": "University of Cambridge",
+      "error": "ConnectionError: HTTPSConnectionPool(host='jobs.cam.ac.uk', port=443): Max retries exceeded with url: /job/?format=rss&u",
+      "days": 72
+    },
+    {
+      "source": "Aon",
+      "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))",
+      "days": 8
+    },
+    {
+      "source": "Susquehanna (SIG)",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /api/jobs?location",
+      "days": 8
+    }
+  ],
+  "pipeline": {
+    "ready": {
+      "ready_at": "2026-12-27T08:45:27+00:00",
+      "pending": 9,
+      "ad_text": 9,
+      "gated": 2,
+      "fit_ge_2": 4,
+      "first_seen_days": [
+        "2026-12-27"
+      ],
+      "file": "/Users/danielito/Projects/job-radar/state/pending.jsonl"
+    },
+    "enrich": {
+      "enrich_at": "2026-12-27T08:45:13+00:00",
+      "needed": 7,
+      "seconds": 13,
+      "enriched": 7,
+      "failed": 0,
+      "skipped": 0,
+      "restage_dropped": 0,
+      "linkedin_fetched": 3,
+      "linkedin_blocked": false,
+      "skipped_by_notes": 0,
+      "hosts": {
+        "linkedin.com": {
+          "ok": 3
+        },
+        "mlp.eightfold.ai": {
+          "ok": 1
+        }
+      },
+      "runs": [
+        {
+          "enrich_at": "2026-12-27T02:04:49+00:00",
+          "needed": 3,
+          "seconds": 1,
+          "enriched": 3,
+          "failed": 0,
+          "skipped": 0,
+          "restage_dropped": 0,
+          "linkedin_fetched": 0,
+          "linkedin_blocked": false,
+          "skipped_by_notes": 0,
+          "hosts": {
+            "blackrock.wd1.myworkdayjobs.com": {
+              "ok": 1
+            },
+            "careers.point72.com": {
+              "ok": 1
+            },
+            "optiver.com": {
+              "ok": 1
+            }
+          }
+        },
+        {
+          "enrich_at": "2026-12-27T08:45:13+00:00",
+          "needed": 4,
+          "seconds": 13,
+          "enriched": 4,
+          "failed": 0,
+          "skipped": 0,
+          "restage_dropped": 0,
+          "linkedin_fetched": 3,
+          "linkedin_blocked": false,
+          "skipped_by_notes": 0,
+          "hosts": {
+            "linkedin.com": {
+              "ok": 3
+            },
+            "mlp.eightfold.ai": {
+              "ok": 1
+            }
+          }
+        }
+      ]
+    }
+  }
+}
