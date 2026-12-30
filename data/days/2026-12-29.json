@@ -1,569 +1,1004 @@
 {
-  "schema": 1,
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T11:43:29+00:00",
-  "status": "ok",
-  "data_refreshed": "2026-12-29",
-  "window_from": "2026-12-28T00:30:06+00:00",
-  "catch_up": true,
-  "days_covered": 2,
-  "first_digest": false,
-  "stats": {
-    "pending": 25,
-    "ad_text": 11,
-    "passed_gates": 8,
-    "kept": 2,
-    "shown": 8,
-    "held_over": 0,
-    "waiting_for_ad": 13,
-    "low": 6,
-    "removed": 0,
-    "excluded": 4,
-    "excluded_location": 1,
-    "excluded_clearance": 1,
-    "dropped": 0,
-    "sources_failed": 8,
-    "top": 0,
-    "check": 0,
-    "high_pay": 0,
-    "ideal": 0,
-    "broad": 0,
-    "startups": 0
+ "schema": 1,
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T12:23:24+00:00",
+ "status": "ok",
+ "data_refreshed": "2026-12-29",
+ "window_from": "2026-12-28T00:30:06+00:00",
+ "catch_up": true,
+ "days_covered": 2,
+ "first_digest": false,
+ "stats": {
+  "pending": 26,
+  "ad_text": 25,
+  "passed_gates": 17,
+  "kept": 9,
+  "shown": 20,
+  "held_over": 0,
+  "waiting_for_ad": 0,
+  "low": 11,
+  "removed": 0,
+  "excluded": 6,
+  "excluded_location": 1,
+  "excluded_clearance": 1,
+  "dropped": 0,
+  "sources_failed": 8,
+  "top": 0,
+  "check": 0,
+  "high_pay": 0,
+  "ideal": 0,
+  "broad": 0,
+  "startups": 1
+ },
+ "notes": [
+  "6 excluded, not listed: 1 for seniority or experience (more than 2 years); 3 because they require a PhD; 1 because they need security clearance, UK nationality or UK residency; 1 for location (outside the UK and EU, or in the EU without a visa or relocation sponsorship offer).",
+  "11 unlikely fits (gate, low score or reviewer call) are listed at the bottom with the reason, not hidden.",
+  "Two batches today: the morning poll, then a second poll at 12:15 UTC that read the 13 ads still waiting plus 1 new posting.",
+  "Ad text fetched for 20 postings today."
+ ],
+ "items": [
+  {
+   "key": "f529b34f82b1cdb5",
+   "dup_keys": [],
+   "section": "worth",
+   "sector": "Energy and climate",
+   "stage": "Established",
+   "high_pay": false,
+   "pay": "",
+   "ideal": false,
+   "ideal_why": "",
+   "low_reason": "",
+   "broad": false,
+   "broad_why": "",
+   "title": "Intern - Modelling and Data Analytics - 2027",
+   "employer": "Baker Hughes",
+   "hub": "Surrey-Sussex",
+   "closes": "rolling",
+   "type_id": 8,
+   "type_name": "Modelling / simulation engineer",
+   "fit": 3.6,
+   "cv": "Modelling and simulation",
+   "why": "\"Inkjet process simulator: droplet flight (Schiller-Naumann drag, Monte Carlo nozzle variation), impact/spreading (Pasandideh-Fard), fixation (Antoine evaporation, latex film formation); operating-window maps (github.com/pf-oc/inkjet-process-sim)\" (ad mentions first-principles, matlab, modelling, python)",
+   "angle": "Built a full inkjet process chain model from first principles and produced operating-window maps; keen to apply it to Baker Hughes modelling work.",
+   "flags": [
+    "sponsor licence unknown",
+    "dated 2026-12-28, first seen 2026-12-29; may be an older ad",
+    "12 month internship from June 2027 for students or recent graduates; check that a 2025 MSc graduate counts"
+   ],
+   "url": "https://www.linkedin.com/jobs/view/4506829264",
+   "url_direct": "",
+   "url_linkedin": "https://www.linkedin.com/jobs/view/4506829264",
+   "first_seen": "2026-12-29",
+   "source": "LinkedIn (JobSpy)",
+   "ad_read": true,
+   "reviewed": true
   },
-  "notes": [
-    "4 excluded, not listed: 1 for seniority or experience (more than 2 years); 1 because they require a PhD; 1 because they need security clearance, UK nationality or UK residency; 1 for location (outside the UK and EU, or in the EU without a visa or relocation sponsorship offer).",
-    "6 unlikely fits (gate, low score or reviewer call) are listed at the bottom with the reason, not hidden.",
-    "Ad text fetched for 3 postings today; LinkedIn paused after 7 (rate limit)",
-    "13 postings wait for their full ad before scoring."
-  ],
-  "items": [
-    {
-      "key": "c01cedd6ad457934",
-      "dup_keys": [],
-      "section": "worth",
-      "sector": "Photonics and lasers",
-      "stage": "Unknown",
-      "high_pay": false,
-      "pay": "£26,500.00-£29,000.00 per year",
-      "ideal": false,
-      "ideal_why": "",
-      "low_reason": "",
-      "broad": false,
-      "broad_why": "",
-      "title": "Photonics Process Technician",
-      "employer": "Helia Photonics Ltd",
-      "hub": "Edinburgh",
-      "closes": "rolling",
-      "type_id": 2,
-      "type_name": "Research / facility technician, experimental officer",
-      "fit": 3.56,
-      "cv": "Lab and vacuum hardware",
-      "why": "\"Maintained and repaired UHV components (gauges, valves, readouts); helped reassemble and test the ZERNIKELEIF facility\" (ad mentions assembly, cleanroom, laboratory, lasers)",
-      "angle": "Hands-on vacuum maintenance and instrument reassembly; comfortable owning shared equipment.",
-      "flags": [
-        "sponsor licence unknown",
-        "£26,500.00-£29,000.00 per year",
-        "dated 2026-12-28, first seen 2026-12-29; may be an older ad",
-        "no degree or experience required; full training provided"
-      ],
-      "url": "https://uk.indeed.com/viewjob?jk=c0fbda2c1dfcaeb7",
-      "url_direct": "",
-      "url_linkedin": "",
-      "first_seen": "2026-12-29",
-      "source": "Indeed UK (JobSpy)",
-      "ad_read": true,
-      "reviewed": true
-    },
-    {
-      "key": "934aea9ae5d901b5",
-      "dup_keys": [],
-      "section": "maybe",
-      "sector": "Scientific AI",
-      "stage": "Unknown",
-      "high_pay": false,
-      "pay": "",
-      "ideal": false,
-      "ideal_why": "",
-      "low_reason": "",
-      "broad": false,
-      "broad_why": "",
-      "title": "Materials Engineer | Remote",
-      "employer": "Crossing Hurdles",
-      "hub": "UK (unspecified)",
-      "closes": "rolling",
-      "type_id": 5,
-      "type_name": "Materials / characterisation scientist (industry)",
-      "fit": 2.7,
-      "cv": "Modelling and simulation",
-      "why": "\"Inkjet process simulator: droplet flight (Schiller-Naumann drag, Monte Carlo nozzle variation), impact/spreading (Pasandideh-Fard), fixation (Antoine evaporation, latex film formation); operating-window maps (github.com/pf-oc/inkjet-process-sim)\" (ad mentions models, python, simulation)",
-      "angle": "Synthesis-to-measurement loop on 2D materials (exfoliation, spray-coating, AFM/STM, UV-Vis, FT-IR).",
-      "flags": [
-        "sponsor licence unknown",
-        "dated 2026-12-26, first seen 2026-12-28; may be an older ad",
-        "Crossing Hurdles is a recruiting platform; likely a remote contract AI training gig for an unnamed client; confirm UK location"
-      ],
-      "url": "https://www.linkedin.com/jobs/view/4505294683",
-      "url_direct": "",
-      "url_linkedin": "https://www.linkedin.com/jobs/view/4505294683",
-      "first_seen": "2026-12-28",
-      "source": "LinkedIn (JobSpy)",
-      "ad_read": true,
-      "reviewed": true
-    },
-    {
-      "key": "20edd89eb73b4b55",
-      "dup_keys": [],
-      "section": "low",
-      "sector": "Other",
-      "stage": "Unknown",
-      "high_pay": false,
-      "pay": "£28,000 - £34,000",
-      "ideal": false,
-      "ideal_why": "",
-      "low_reason": "low fit score",
-      "broad": false,
-      "broad_why": "",
-      "title": "Entry-Level Robotics Engineer",
-      "employer": "Neurabotics Ltd",
-      "hub": "UK (unspecified)",
-      "closes": "rolling",
-      "type_id": 31,
-      "type_name": "Broad graduate / entry-level programme (any STEM background)",
-      "fit": 1.52,
-      "cv": "Lab and vacuum hardware",
-      "why": "\"Maintained and repaired UHV components (gauges, valves, readouts); helped reassemble and test the ZERNIKELEIF facility\" (ad mentions assembly, hands-on, repair)",
-      "angle": "Physics MSc with analytical, modelling and programming depth; learns new domains fast and wants a structured entry route.",
-      "flags": [
-        "sponsor licence no",
-        "no-AI rule",
-        "£28,000 - £34,000"
-      ],
-      "url": "https://uk.indeed.com/viewjob?jk=53067345d50aa638",
-      "url_direct": "",
-      "url_linkedin": "",
-      "first_seen": "2026-12-29",
-      "source": "Indeed UK (JobSpy)",
-      "ad_read": true,
-      "reviewed": false
-    },
-    {
-      "key": "53ccef733c0d9376",
-      "dup_keys": [],
-      "section": "low",
-      "sector": "Other",
-      "stage": "Unknown",
-      "high_pay": false,
-      "pay": "",
-      "ideal": false,
-      "ideal_why": "",
-      "low_reason": "low fit score",
-      "broad": false,
-      "broad_why": "",
-      "title": "Clinical Scientist",
-      "employer": "CHEManager International",
-      "hub": "Birmingham-Midlands",
-      "closes": "rolling",
-      "type_id": 27,
-      "type_name": "Medical physics / clinical science (NHS)",
-      "fit": 1.47,
-      "cv": "General graduate",
-      "why": "\"Selective research master (up to 12 students/year), Holland and TopMaster scholarships\" (ad mentions analytical, graduate, msc, teaching)",
-      "angle": "Radiation-matter interaction modelling (SRIM) and instrument QA mindset.",
-      "flags": [
-        "sponsor licence unknown",
-        "dated 2026-12-26, first seen 2026-12-28; may be an older ad"
-      ],
-      "url": "https://www.linkedin.com/jobs/view/4505292663",
-      "url_direct": "",
-      "url_linkedin": "https://www.linkedin.com/jobs/view/4505292663",
-      "first_seen": "2026-12-28",
-      "source": "LinkedIn (JobSpy)",
-      "ad_read": true,
-      "reviewed": false
-    },
-    {
-      "key": "f776067fea5c2b41",
-      "dup_keys": [],
-      "section": "low",
-      "sector": "Teaching",
-      "stage": "Public and academic",
-      "high_pay": false,
-      "pay": "",
-      "ideal": false,
-      "ideal_why": "",
-      "low_reason": "low fit score",
-      "broad": false,
-      "broad_why": "",
-      "title": "Higher Level Teaching Assistant (HLTA)- Literacy Support (Primarily Year 7)",
-      "employer": "Sir John Talbot's School",
-      "hub": "UK (unspecified)",
-      "closes": "2027-01-11",
-      "type_id": 25,
-      "type_name": "Teaching route (cover supervisor, unqualified teacher, physics PGCE)",
-      "fit": 1.4,
-      "cv": "General graduate",
-      "why": "\"Science outreach presenter to high-school students; symposium co-organiser\" (ad mentions teaching)",
-      "angle": "STEM outreach to high-school students; workshop facilitation.",
-      "flags": [
-        "sponsor licence unknown"
-      ],
-      "url": "https://teaching-vacancies.service.gov.uk/jobs/higher-level-teaching-assistant-hlta-literacy-support-primarily-year-7",
-      "url_direct": "https://teaching-vacancies.service.gov.uk/jobs/higher-level-teaching-assistant-hlta-literacy-support-primarily-year-7",
-      "url_linkedin": "",
-      "first_seen": "2026-12-29",
-      "source": "Teaching Vacancies API (DfE)",
-      "ad_read": true,
-      "reviewed": false
-    },
-    {
-      "key": "1ff0fde95b5ca8b3",
-      "dup_keys": [],
-      "section": "low",
-      "sector": "Teaching",
-      "stage": "Public and academic",
-      "high_pay": false,
-      "pay": "£22,119 - £22,825",
-      "ideal": false,
-      "ideal_why": "",
-      "low_reason": "low fit score",
-      "broad": false,
-      "broad_why": "",
-      "title": "Teaching Assistant",
-      "employer": "The Meadows Primary Academy",
-      "hub": "UK (unspecified)",
-      "closes": "2027-01-08",
-      "type_id": 25,
-      "type_name": "Teaching route (cover supervisor, unqualified teacher, physics PGCE)",
-      "fit": 1.4,
-      "cv": "General graduate",
-      "why": "\"IT support lead for an accounting firm's COVID-19 move to digital operations; ran user workshops\" (ad mentions teaching)",
-      "angle": "STEM outreach to high-school students; workshop facilitation.",
-      "flags": [
-        "sponsor licence unknown",
-        "£22,119 - £22,825",
-        "dated 2026-12-28, first seen 2026-12-29; may be an older ad"
-      ],
-      "url": "https://teaching-vacancies.service.gov.uk/jobs/teaching-assistant-565a44d9-5540-4968-a543-15014c94dbc2",
-      "url_direct": "https://teaching-vacancies.service.gov.uk/jobs/teaching-assistant-565a44d9-5540-4968-a543-15014c94dbc2",
-      "url_linkedin": "",
-      "first_seen": "2026-12-29",
-      "source": "Teaching Vacancies API (DfE)",
-      "ad_read": true,
-      "reviewed": false
-    },
-    {
-      "key": "9c28ccb61fd08a7b",
-      "dup_keys": [],
-      "section": "low",
-      "sector": "Teaching",
-      "stage": "Public and academic",
-      "high_pay": false,
-      "pay": "",
-      "ideal": false,
-      "ideal_why": "",
-      "low_reason": "low fit score",
-      "broad": false,
-      "broad_why": "",
-      "title": "Educational Teaching Assistant",
-      "employer": "St John Fisher Catholic Voluntary Academy",
-      "hub": "UK (unspecified)",
-      "closes": "2027-01-03",
-      "type_id": 25,
-      "type_name": "Teaching route (cover supervisor, unqualified teacher, physics PGCE)",
-      "fit": 0.83,
-      "cv": "General graduate",
-      "why": "\"Science outreach presenter to high-school students; symposium co-organiser\" (ad mentions teaching)",
-      "angle": "STEM outreach to high-school students; workshop facilitation.",
-      "flags": [
-        "sponsor licence unknown",
-        "dated 2026-12-28, first seen 2026-12-29; may be an older ad"
-      ],
-      "url": "https://teaching-vacancies.service.gov.uk/jobs/educational-teaching-assistant-e1e625e8-7e50-4e62-807f-7649d7e8ed9a",
-      "url_direct": "https://teaching-vacancies.service.gov.uk/jobs/educational-teaching-assistant-e1e625e8-7e50-4e62-807f-7649d7e8ed9a",
-      "url_linkedin": "",
-      "first_seen": "2026-12-29",
-      "source": "Teaching Vacancies API (DfE)",
-      "ad_read": true,
-      "reviewed": false
-    },
-    {
-      "key": "dcad33913af399c1",
-      "dup_keys": [],
-      "section": "low",
-      "sector": "Other",
-      "stage": "Unknown",
-      "high_pay": false,
-      "pay": "",
-      "ideal": false,
-      "ideal_why": "",
-      "low_reason": "low fit score",
-      "broad": false,
-      "broad_why": "",
-      "title": "Online Tutor (KS3, GCSE and A Level), Self-employed",
-      "employer": "IMPACTbysaba",
-      "hub": "Remote-UK",
-      "closes": "rolling",
-      "type_id": 23,
-      "type_name": "Tutoring (physics, maths, Spanish)",
-      "fit": 0.27,
-      "cv": "General graduate",
-      "why": "\"Science outreach presenter to high-school students; symposium co-organiser\" (ad mentions teaching)",
-      "angle": "Outreach presenting and workshop delivery.",
-      "flags": [
-        "sponsor licence unknown",
-        "dated 2026-12-27, first seen 2026-12-29; may be an older ad"
-      ],
-      "url": "https://uk.indeed.com/viewjob?jk=9dbf5d85e03d80ce",
-      "url_direct": "",
-      "url_linkedin": "",
-      "first_seen": "2026-12-29",
-      "source": "Indeed UK (JobSpy)",
-      "ad_read": true,
-      "reviewed": false
-    }
-  ],
-  "deadlines": [
-    {
-      "employer": "Lumentum UK",
-      "scheme": "Shift Process Engineer",
-      "closes": "2026-12-31"
-    },
-    {
-      "employer": "Atlas Copco Group",
-      "scheme": "Edwards Evolve - Global Procurement & Supply Chain Graduate Programme - UK",
-      "closes": "2026-12-31"
-    },
-    {
-      "employer": "Charlestown Community Primary School",
-      "scheme": "Teaching Assistant Level 1 - SEN 32 Hours",
-      "closes": "2026-12-31"
-    },
-    {
-      "employer": "Physicsworldjobs",
-      "scheme": "Fraunhofer UK Research Ltd: Graduate Photonics Engineer",
-      "closes": "2027-01-03"
-    },
-    {
-      "employer": "Bletchingley Village Primary School & Nursery",
-      "scheme": "Teaching Assistant",
-      "closes": "2027-01-04"
-    },
-    {
-      "employer": "University of St Andrews",
-      "scheme": "Technician (Research and Teaching) - TG1364",
-      "closes": "2027-01-04"
-    },
-    {
-      "employer": "Harris Academy South Norwood",
-      "scheme": "Higher Level Teaching Assistant",
-      "closes": "2027-01-04"
-    },
-    {
-      "employer": "Chislehurst School for Girls",
-      "scheme": "​Higher Level Teaching Assistant -  ​English, Maths and/or Science",
-      "closes": "2027-01-04"
-    },
-    {
-      "employer": "Ark St Alban's Academy",
-      "scheme": "Graduate Teaching Assistant",
-      "closes": "2027-01-04"
-    },
-    {
-      "employer": "Harris Academy Billericay",
-      "scheme": "Graduate Maths Tutor",
-      "closes": "2027-01-04"
-    },
-    {
-      "employer": "Morley College London",
-      "scheme": "IT Technician - (3 Months Fixed Term Contract)",
-      "closes": "2027-01-04"
-    },
-    {
-      "employer": "Morley College London",
-      "scheme": "Science Lab Technician / Demonstrator (0.3443 FTE)",
-      "closes": "2027-01-05"
-    },
-    {
-      "employer": "University of Nottingham",
-      "scheme": "PhD Studentship: Sustainable aviation fuel thermochemical modelling (ENG422)",
-      "closes": "2027-01-05"
-    },
-    {
-      "employer": "Binnies",
-      "scheme": "Graduate Flood and Coastal Consultant",
-      "closes": "2027-01-06"
-    },
-    {
-      "employer": "Canary Wharf Secondary",
-      "scheme": "Science Technician",
-      "closes": "2027-01-06"
-    },
-    {
-      "employer": "University of Leeds",
-      "scheme": "Knowledge Transfer Data Scientist (KTP Associate) (CSRIS1410)",
-      "closes": "2027-01-06"
-    },
-    {
-      "employer": "University of Leeds",
-      "scheme": "Clinical Research Technician (MHLCM1451)",
-      "closes": "2027-01-06"
-    },
-    {
-      "employer": "Springer Nature",
-      "scheme": "Subeditor",
-      "closes": "2027-01-07"
-    },
-    {
-      "employer": "Physicsworldjobs",
-      "scheme": "ELI Beamlines (ELI ERIC): Data Engineer (343)",
-      "closes": "2027-01-08"
-    },
-    {
-      "employer": "Egis Group",
-      "scheme": "Intern Aviation Consultant",
-      "closes": "2027-01-08"
-    },
-    {
-      "employer": "Nower Hill High School",
-      "scheme": "Science Technician",
-      "closes": "2027-01-08"
-    },
-    {
-      "employer": "University of Birmingham",
-      "scheme": "Electronic Teaching Support Technician - Engineering, Engineering and Physical Sciences - 52952 - Grade 5",
-      "closes": "2027-01-10"
-    },
-    {
-      "employer": "Herschel Grammar School",
-      "scheme": "Design and Technology Technician",
-      "closes": "2027-01-11"
-    },
-    {
-      "employer": "University of Bath",
-      "scheme": "Research Assistant (SS14137)",
-      "closes": "2027-01-11"
-    }
-  ],
-  "filtered": [],
-  "filtered_more": "",
-  "cv_version": "",
-  "source_health": [
-    {
-      "source": "Reed API",
-      "error": "RuntimeError: REED_API_KEY not set",
-      "days": 76
-    },
-    {
-      "source": "Adzuna API",
-      "error": "RuntimeError: ADZUNA_APP_ID / ADZUNA_APP_KEY not set",
-      "days": 76
-    },
-    {
-      "source": "Microsoft",
-      "error": "SSLError: HTTPSConnectionPool(host='gcsservices.careers.microsoft.com', port=443): Max retries exceeded with url: /searc",
-      "days": 76
-    },
-    {
-      "source": "ORCA Computing",
-      "error": "ConnectionError: HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/b",
-      "days": 76
-    },
-    {
-      "source": "Modo Energy",
-      "error": "ConnectionError: HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/b",
-      "days": 76
-    },
-    {
-      "source": "University of Cambridge",
-      "error": "ConnectionError: HTTPSConnectionPool(host='jobs.cam.ac.uk', port=443): Max retries exceeded with url: /job/?format=rss&u",
-      "days": 76
-    },
-    {
-      "source": "Aon",
-      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-      "days": 12
-    },
-    {
-      "source": "Susquehanna (SIG)",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /api/jobs?location",
-      "days": 12
-    }
-  ],
-  "pipeline": {
-    "ready": {
-      "ready_at": "2026-12-29T11:38:42+00:00",
-      "pending": 25,
-      "ad_text": 11,
-      "gated": 3,
-      "fit_ge_2": 6,
-      "first_seen_days": [
-        "2026-12-28",
-        "2026-12-29"
-      ],
-      "file": "/Users/danielito/Projects/job-radar/state/pending.jsonl"
-    },
-    "enrich": {
-      "enrich_at": "2026-12-29T11:38:21+00:00",
-      "needed": 20,
-      "seconds": 19,
-      "enriched": 3,
-      "failed": 4,
-      "skipped": 13,
-      "restage_dropped": 0,
-      "linkedin_fetched": 7,
-      "linkedin_blocked": true,
-      "skipped_by_notes": 0,
-      "hosts": {
-        "linkedin.com": {
-          "ok": 3,
-          "429": 1,
-          "linkedin": 12
-        },
-        "physicsworldjobs.com": {
-          "too_short": 1
-        }
-      },
-      "runs": [
-        {
-          "enrich_at": "2026-12-29T07:20:31+00:00",
-          "needed": 3,
-          "seconds": 12,
-          "enriched": 0,
-          "failed": 3,
-          "skipped": 0,
-          "restage_dropped": 0,
-          "linkedin_fetched": 3,
-          "linkedin_blocked": false,
-          "skipped_by_notes": 0,
-          "hosts": {
-            "linkedin.com": {
-              "443": 3
-            }
-          }
-        },
-        {
-          "enrich_at": "2026-12-29T11:38:21+00:00",
-          "needed": 17,
-          "seconds": 19,
-          "enriched": 3,
-          "failed": 1,
-          "skipped": 13,
-          "restage_dropped": 0,
-          "linkedin_fetched": 4,
-          "linkedin_blocked": true,
-          "skipped_by_notes": 0,
-          "hosts": {
-            "linkedin.com": {
-              "ok": 3,
-              "429": 1,
-              "linkedin": 12
-            },
-            "physicsworldjobs.com": {
-              "too_short": 1
-            }
-          }
-        }
-      ]
-    }
+  {
+   "key": "c01cedd6ad457934",
+   "dup_keys": [],
+   "section": "worth",
+   "sector": "Photonics and lasers",
+   "stage": "Unknown",
+   "high_pay": false,
+   "pay": "£26,500.00-£29,000.00 per year",
+   "ideal": false,
+   "ideal_why": "",
+   "low_reason": "",
+   "broad": false,
+   "broad_why": "",
+   "title": "Photonics Process Technician",
+   "employer": "Helia Photonics Ltd",
+   "hub": "Edinburgh",
+   "closes": "rolling",
+   "type_id": 2,
+   "type_name": "Research / facility technician, experimental officer",
+   "fit": 3.56,
+   "cv": "Lab and vacuum hardware",
+   "why": "\"Maintained and repaired UHV components (gauges, valves, readouts); helped reassemble and test the ZERNIKELEIF facility\" (ad mentions assembly, cleanroom, laboratory, lasers)",
+   "angle": "Hands-on vacuum maintenance and instrument reassembly; comfortable owning shared equipment.",
+   "flags": [
+    "sponsor licence unknown",
+    "£26,500.00-£29,000.00 per year",
+    "dated 2026-12-28, first seen 2026-12-29; may be an older ad",
+    "no degree or experience required; full training provided"
+   ],
+   "url": "https://uk.indeed.com/viewjob?jk=c0fbda2c1dfcaeb7",
+   "url_direct": "",
+   "url_linkedin": "",
+   "first_seen": "2026-12-29",
+   "source": "Indeed UK (JobSpy)",
+   "ad_read": true,
+   "reviewed": true
+  },
+  {
+   "key": "6d67d16bf16cd881",
+   "dup_keys": [],
+   "section": "worth",
+   "sector": "Other",
+   "stage": "Unknown",
+   "high_pay": false,
+   "pay": "",
+   "ideal": false,
+   "ideal_why": "",
+   "low_reason": "",
+   "broad": false,
+   "broad_why": "",
+   "title": "Graduate Machine Learning Researcher",
+   "employer": "Longshot Systems",
+   "hub": "London",
+   "closes": "rolling",
+   "type_id": 7,
+   "type_name": "National lab / science graduate scheme",
+   "fit": 3.4,
+   "cv": "Data and machine learning",
+   "why": "\"Spiking neural networks in Google JAX (CUBA-LIF, ferroelectric FeLIF); revised training method; 3x accuracy on SHD\" (ad mentions machine learning, python, statistics)",
+   "angle": "Research master with two embedded lab projects; ready for structured rotations.",
+   "flags": [
+    "sponsor licence unknown",
+    "PhD or research Masters accepted equally",
+    "sports betting quant modelling"
+   ],
+   "url": "https://www.linkedin.com/jobs/view/4507012883",
+   "url_direct": "",
+   "url_linkedin": "https://www.linkedin.com/jobs/view/4507012883",
+   "first_seen": "2026-12-29",
+   "source": "LinkedIn (JobSpy)",
+   "ad_read": true,
+   "reviewed": true
+  },
+  {
+   "key": "34bfa8aa3091552a",
+   "dup_keys": [],
+   "section": "worth",
+   "sector": "Other",
+   "stage": "Unknown",
+   "high_pay": false,
+   "pay": "",
+   "ideal": false,
+   "ideal_why": "",
+   "low_reason": "",
+   "broad": false,
+   "broad_why": "",
+   "title": "Ocean, Atmosphere & Earth Observation Scientist (Remote)",
+   "employer": "Crewlia",
+   "hub": "UK (unspecified)",
+   "closes": "rolling",
+   "type_id": 9,
+   "type_name": "Calibration, metrology or Earth-observation scientist",
+   "fit": 3.32,
+   "cv": "Data and machine learning",
+   "why": "\"Spiking neural networks in Google JAX (CUBA-LIF, ferroelectric FeLIF); revised training method; 3x accuracy on SHD\" (ad mentions earth observation, python)",
+   "angle": "TROPOMI-style push-broom spectrometer calibration pipeline: 0.05% RMS radiometric residual.",
+   "flags": [
+    "sponsor licence unknown",
+    "remote; ad text is thin, check whether this is a contract task platform"
+   ],
+   "url": "https://www.linkedin.com/jobs/view/4507020110",
+   "url_direct": "",
+   "url_linkedin": "https://www.linkedin.com/jobs/view/4507020110",
+   "first_seen": "2026-12-29",
+   "source": "LinkedIn (JobSpy)",
+   "ad_read": true,
+   "reviewed": true
+  },
+  {
+   "key": "401ada75cb27acf9",
+   "dup_keys": [],
+   "section": "worth",
+   "sector": "Other",
+   "stage": "Scale-up",
+   "high_pay": false,
+   "pay": "£6,000 per year",
+   "ideal": false,
+   "ideal_why": "",
+   "low_reason": "",
+   "broad": false,
+   "broad_why": "",
+   "title": "Materials Engineer",
+   "employer": "Rivan Industries",
+   "hub": "London",
+   "closes": "rolling",
+   "type_id": 5,
+   "type_name": "Materials / characterisation scientist (industry)",
+   "fit": 3.0,
+   "cv": "Nanomaterials",
+   "why": "\"Graphene by electrochemical exfoliation; UV-Vis and AFM characterisation\" (ad mentions characterisation, coatings, materials scientist, sem)",
+   "angle": "Synthesis-to-measurement loop on 2D materials (exfoliation, spray-coating, AFM/STM, UV-Vis, FT-IR).",
+   "flags": [
+    "sponsor licence yes",
+    "£6,000 per year",
+    "dated 2026-12-28, first seen 2026-12-29; may be an older ad",
+    "ad says a PhD would be valuable but is not required",
+    "core skills ask hands-on kiln, furnace or high temperature process experience",
+    "pay field reads £6,000 per year; check the real salary"
+   ],
+   "url": "https://www.linkedin.com/jobs/view/4506677970",
+   "url_direct": "",
+   "url_linkedin": "https://www.linkedin.com/jobs/view/4506677970",
+   "first_seen": "2026-12-29",
+   "source": "LinkedIn (JobSpy)",
+   "ad_read": true,
+   "reviewed": true
+  },
+  {
+   "key": "934aea9ae5d901b5",
+   "dup_keys": [],
+   "section": "maybe",
+   "sector": "Scientific AI",
+   "stage": "Unknown",
+   "high_pay": false,
+   "pay": "",
+   "ideal": false,
+   "ideal_why": "",
+   "low_reason": "",
+   "broad": false,
+   "broad_why": "",
+   "title": "Materials Engineer | Remote",
+   "employer": "Crossing Hurdles",
+   "hub": "UK (unspecified)",
+   "closes": "rolling",
+   "type_id": 5,
+   "type_name": "Materials / characterisation scientist (industry)",
+   "fit": 2.7,
+   "cv": "Modelling and simulation",
+   "why": "\"Inkjet process simulator: droplet flight (Schiller-Naumann drag, Monte Carlo nozzle variation), impact/spreading (Pasandideh-Fard), fixation (Antoine evaporation, latex film formation); operating-window maps (github.com/pf-oc/inkjet-process-sim)\" (ad mentions models, python, simulation)",
+   "angle": "Synthesis-to-measurement loop on 2D materials (exfoliation, spray-coating, AFM/STM, UV-Vis, FT-IR).",
+   "flags": [
+    "sponsor licence unknown",
+    "dated 2026-12-26, first seen 2026-12-28; may be an older ad",
+    "Crossing Hurdles is a recruiting platform; likely a remote contract AI training gig for an unnamed client; confirm UK location"
+   ],
+   "url": "https://www.linkedin.com/jobs/view/4505294683",
+   "url_direct": "",
+   "url_linkedin": "https://www.linkedin.com/jobs/view/4505294683",
+   "first_seen": "2026-12-28",
+   "source": "LinkedIn (JobSpy)",
+   "ad_read": true,
+   "reviewed": true
+  },
+  {
+   "key": "816088f10573bafd",
+   "dup_keys": [],
+   "section": "maybe",
+   "sector": "Aerospace, defence and industrial",
+   "stage": "Established",
+   "high_pay": false,
+   "pay": "",
+   "ideal": false,
+   "ideal_why": "",
+   "low_reason": "",
+   "broad": false,
+   "broad_why": "",
+   "title": "R&D Electrical Test technician",
+   "employer": "Prysmian",
+   "hub": "UK (unspecified)",
+   "closes": "rolling",
+   "type_id": 2,
+   "type_name": "Research / facility technician, experimental officer",
+   "fit": 2.59,
+   "cv": "Lab and vacuum hardware",
+   "why": "\"Maintained and repaired UHV components (gauges, valves, readouts); helped reassemble and test the ZERNIKELEIF facility\" (ad mentions laboratory, maintenance, test rigs)",
+   "angle": "Hands-on vacuum maintenance and instrument reassembly; comfortable owning shared equipment.",
+   "flags": [
+    "sponsor licence unknown"
+   ],
+   "url": "https://www.linkedin.com/jobs/view/4507018733",
+   "url_direct": "",
+   "url_linkedin": "https://www.linkedin.com/jobs/view/4507018733",
+   "first_seen": "2026-12-29",
+   "source": "LinkedIn (JobSpy)",
+   "ad_read": true,
+   "reviewed": false
+  },
+  {
+   "key": "3bfbfa44fce10504",
+   "dup_keys": [],
+   "section": "maybe",
+   "sector": "Other",
+   "stage": "Unknown",
+   "high_pay": false,
+   "pay": "",
+   "ideal": false,
+   "ideal_why": "",
+   "low_reason": "",
+   "broad": false,
+   "broad_why": "",
+   "title": "R&D Engineer",
+   "employer": "Hays",
+   "hub": "UK (unspecified)",
+   "closes": "rolling",
+   "type_id": 4,
+   "type_name": "Process / R&D engineer, thin films and semiconductors",
+   "fit": 2.31,
+   "cv": "General graduate",
+   "why": "\"Three self-directed 2026 technical projects with public code\" (ad mentions analytical, graduate, problem-solving)",
+   "angle": "Implantation and sputter-gun experience; SRIM-guided process design.",
+   "flags": [
+    "sponsor licence unknown",
+    "Hays is a recruiter; client not named"
+   ],
+   "url": "https://www.linkedin.com/jobs/view/4505861776",
+   "url_direct": "",
+   "url_linkedin": "https://www.linkedin.com/jobs/view/4505861776",
+   "first_seen": "2026-12-29",
+   "source": "LinkedIn (JobSpy)",
+   "ad_read": true,
+   "reviewed": true
+  },
+  {
+   "key": "ef08630b28064e62",
+   "dup_keys": [],
+   "section": "maybe",
+   "sector": "Biotech and lab tools",
+   "stage": "Established",
+   "high_pay": false,
+   "pay": "",
+   "ideal": false,
+   "ideal_why": "",
+   "low_reason": "",
+   "broad": false,
+   "broad_why": "",
+   "title": "Laboratory Technician",
+   "employer": "Novogene Europe",
+   "hub": "Cambridge",
+   "closes": "rolling",
+   "type_id": 2,
+   "type_name": "Research / facility technician, experimental officer",
+   "fit": 2.0,
+   "cv": "Lab and vacuum hardware",
+   "why": "\"Maintained and repaired UHV components (gauges, valves, readouts); helped reassemble and test the ZERNIKELEIF facility\" (ad mentions instrument, laboratory, maintain)",
+   "angle": "Hands-on vacuum maintenance and instrument reassembly; comfortable owning shared equipment.",
+   "flags": [
+    "sponsor licence unknown"
+   ],
+   "url": "https://www.linkedin.com/jobs/view/4497627038",
+   "url_direct": "",
+   "url_linkedin": "https://www.linkedin.com/jobs/view/4497627038",
+   "first_seen": "2026-12-29",
+   "source": "LinkedIn (JobSpy)",
+   "ad_read": true,
+   "reviewed": false
+  },
+  {
+   "key": "ed7fc1a182f2119d",
+   "dup_keys": [],
+   "section": "low",
+   "sector": "Insurance and risk",
+   "stage": "Established",
+   "high_pay": false,
+   "pay": "",
+   "ideal": false,
+   "ideal_why": "",
+   "low_reason": "reviewer: asks practical catastrophe modelling experience (RMS platform) as essential",
+   "broad": false,
+   "broad_why": "",
+   "title": "Research & Modelling Associate",
+   "employer": "Chaucer Group",
+   "hub": "London",
+   "closes": "rolling",
+   "type_id": 8,
+   "type_name": "Modelling / simulation engineer",
+   "fit": 3.75,
+   "cv": "Modelling and simulation",
+   "why": "\"Inkjet process simulator: droplet flight (Schiller-Naumann drag, Monte Carlo nozzle variation), impact/spreading (Pasandideh-Fard), fixation (Antoine evaporation, latex film formation); operating-window maps (github.com/pf-oc/inkjet-process-sim)\" (ad mentions modelling, python, simulation)",
+   "angle": "Built a full inkjet process chain model from first principles and produced operating-window maps.",
+   "flags": [
+    "sponsor licence unknown"
+   ],
+   "url": "https://www.linkedin.com/jobs/view/4507023182",
+   "url_direct": "",
+   "url_linkedin": "https://www.linkedin.com/jobs/view/4507023182",
+   "first_seen": "2026-12-29",
+   "source": "LinkedIn (JobSpy)",
+   "ad_read": true,
+   "reviewed": true
+  },
+  {
+   "key": "7c25e2d0af5e7854",
+   "dup_keys": [],
+   "section": "low",
+   "sector": "Other",
+   "stage": "Unknown",
+   "high_pay": false,
+   "pay": "",
+   "ideal": false,
+   "ideal_why": "",
+   "low_reason": "excluded title (year in industry)",
+   "broad": false,
+   "broad_why": "",
+   "title": "Year in industry placement | CMC, Process Development",
+   "employer": "Immunocore",
+   "hub": "Oxford-Harwell",
+   "closes": "2027-01-11",
+   "type_id": 4,
+   "type_name": "Process / R&D engineer, thin films and semiconductors",
+   "fit": 2.44,
+   "cv": "General graduate",
+   "why": "\"Science outreach presenter to high-school students; symposium co-organiser\" (ad mentions analytical, graduate, presenting, problem-solving)",
+   "angle": "Implantation and sputter-gun experience; SRIM-guided process design.",
+   "flags": [
+    "sponsor licence unknown"
+   ],
+   "url": "https://www.linkedin.com/jobs/view/4498497641",
+   "url_direct": "",
+   "url_linkedin": "https://www.linkedin.com/jobs/view/4498497641",
+   "first_seen": "2026-12-29",
+   "source": "LinkedIn (JobSpy)",
+   "ad_read": true,
+   "reviewed": false
+  },
+  {
+   "key": "c71517f5a522bbdc",
+   "dup_keys": [],
+   "section": "low",
+   "sector": "Other",
+   "stage": "Unknown",
+   "high_pay": false,
+   "pay": "",
+   "ideal": false,
+   "ideal_why": "",
+   "low_reason": "degree discipline not accepted",
+   "broad": false,
+   "broad_why": "",
+   "title": "Electrical Engineering Intern",
+   "employer": "Moog Inc.",
+   "hub": "UK (unspecified)",
+   "closes": "rolling",
+   "type_id": 31,
+   "type_name": "Broad graduate / entry-level programme (any STEM background)",
+   "fit": 2.03,
+   "cv": "General graduate",
+   "why": "\"IT support lead for an accounting firm's COVID-19 move to digital operations; ran user workshops\" (ad mentions analytical, graduate, presentation, problem-solving)",
+   "angle": "Physics MSc with analytical, modelling and programming depth; learns new domains fast and wants a structured entry route.",
+   "flags": [
+    "sponsor licence unknown"
+   ],
+   "url": "https://www.linkedin.com/jobs/view/4499440590",
+   "url_direct": "",
+   "url_linkedin": "https://www.linkedin.com/jobs/view/4499440590",
+   "first_seen": "2026-12-29",
+   "source": "LinkedIn (JobSpy)",
+   "ad_read": true,
+   "reviewed": false
+  },
+  {
+   "key": "2dad4bf239bd3743",
+   "dup_keys": [],
+   "section": "low",
+   "sector": "Other",
+   "stage": "Unknown",
+   "high_pay": false,
+   "pay": "£24,729",
+   "ideal": false,
+   "ideal_why": "",
+   "low_reason": "low fit score",
+   "broad": false,
+   "broad_why": "",
+   "title": "R&D Product Internship - Taste The Future Program UK",
+   "employer": "Mondelēz International",
+   "hub": "Birmingham-Midlands",
+   "closes": "rolling",
+   "type_id": 31,
+   "type_name": "Broad graduate / entry-level programme (any STEM background)",
+   "fit": 1.94,
+   "cv": "General graduate",
+   "why": "\"Science outreach presenter to high-school students; symposium co-organiser\" (ad mentions analytical, presentations)",
+   "angle": "Physics MSc with analytical, modelling and programming depth; learns new domains fast and wants a structured entry route.",
+   "flags": [
+    "sponsor licence no",
+    "2:1 requested (quote UK ENIC comparability)",
+    "fixed-term",
+    "£24,729",
+    "dated 2026-12-28, first seen 2026-12-29; may be an older ad"
+   ],
+   "url": "https://www.linkedin.com/jobs/view/4506693848",
+   "url_direct": "",
+   "url_linkedin": "https://www.linkedin.com/jobs/view/4506693848",
+   "first_seen": "2026-12-29",
+   "source": "LinkedIn (JobSpy)",
+   "ad_read": true,
+   "reviewed": false
+  },
+  {
+   "key": "9ba57545a07060de",
+   "dup_keys": [],
+   "section": "low",
+   "sector": "Semiconductors",
+   "stage": "Established",
+   "high_pay": false,
+   "pay": "",
+   "ideal": false,
+   "ideal_why": "",
+   "low_reason": "low fit score",
+   "broad": false,
+   "broad_why": "",
+   "title": "Device Modelling & PDK Engineer",
+   "employer": "Octric Semiconductors Ltd",
+   "hub": "UK (unspecified)",
+   "closes": "rolling",
+   "type_id": 8,
+   "type_name": "Modelling / simulation engineer",
+   "fit": 1.69,
+   "cv": "Nanomaterials",
+   "why": "\"Graphene by electrochemical exfoliation; UV-Vis and AFM characterisation\" (ad mentions characterization, semiconductor)",
+   "angle": "Built a full inkjet process chain model from first principles and produced operating-window maps.",
+   "flags": [
+    "sponsor licence unknown",
+    "dated 2026-12-29, first seen 2026-12-29; may be an older ad"
+   ],
+   "url": "https://www.linkedin.com/jobs/view/4505092136",
+   "url_direct": "",
+   "url_linkedin": "https://www.linkedin.com/jobs/view/4505092136",
+   "first_seen": "2026-12-29",
+   "source": "LinkedIn (JobSpy)",
+   "ad_read": true,
+   "reviewed": false
+  },
+  {
+   "key": "20edd89eb73b4b55",
+   "dup_keys": [],
+   "section": "low",
+   "sector": "Other",
+   "stage": "Unknown",
+   "high_pay": false,
+   "pay": "£28,000 - £34,000",
+   "ideal": false,
+   "ideal_why": "",
+   "low_reason": "low fit score",
+   "broad": false,
+   "broad_why": "",
+   "title": "Entry-Level Robotics Engineer",
+   "employer": "Neurabotics Ltd",
+   "hub": "UK (unspecified)",
+   "closes": "rolling",
+   "type_id": 31,
+   "type_name": "Broad graduate / entry-level programme (any STEM background)",
+   "fit": 1.52,
+   "cv": "Lab and vacuum hardware",
+   "why": "\"Maintained and repaired UHV components (gauges, valves, readouts); helped reassemble and test the ZERNIKELEIF facility\" (ad mentions assembly, hands-on, repair)",
+   "angle": "Physics MSc with analytical, modelling and programming depth; learns new domains fast and wants a structured entry route.",
+   "flags": [
+    "sponsor licence no",
+    "no-AI rule",
+    "£28,000 - £34,000"
+   ],
+   "url": "https://uk.indeed.com/viewjob?jk=53067345d50aa638",
+   "url_direct": "",
+   "url_linkedin": "",
+   "first_seen": "2026-12-29",
+   "source": "Indeed UK (JobSpy)",
+   "ad_read": true,
+   "reviewed": false
+  },
+  {
+   "key": "53ccef733c0d9376",
+   "dup_keys": [],
+   "section": "low",
+   "sector": "Other",
+   "stage": "Unknown",
+   "high_pay": false,
+   "pay": "",
+   "ideal": false,
+   "ideal_why": "",
+   "low_reason": "low fit score",
+   "broad": false,
+   "broad_why": "",
+   "title": "Clinical Scientist",
+   "employer": "CHEManager International",
+   "hub": "Birmingham-Midlands",
+   "closes": "rolling",
+   "type_id": 27,
+   "type_name": "Medical physics / clinical science (NHS)",
+   "fit": 1.47,
+   "cv": "General graduate",
+   "why": "\"Selective research master (up to 12 students/year), Holland and TopMaster scholarships\" (ad mentions analytical, graduate, msc, teaching)",
+   "angle": "Radiation-matter interaction modelling (SRIM) and instrument QA mindset.",
+   "flags": [
+    "sponsor licence unknown",
+    "dated 2026-12-26, first seen 2026-12-28; may be an older ad"
+   ],
+   "url": "https://www.linkedin.com/jobs/view/4505292663",
+   "url_direct": "",
+   "url_linkedin": "https://www.linkedin.com/jobs/view/4505292663",
+   "first_seen": "2026-12-28",
+   "source": "LinkedIn (JobSpy)",
+   "ad_read": true,
+   "reviewed": false
+  },
+  {
+   "key": "f776067fea5c2b41",
+   "dup_keys": [],
+   "section": "low",
+   "sector": "Teaching",
+   "stage": "Public and academic",
+   "high_pay": false,
+   "pay": "",
+   "ideal": false,
+   "ideal_why": "",
+   "low_reason": "low fit score",
+   "broad": false,
+   "broad_why": "",
+   "title": "Higher Level Teaching Assistant (HLTA)- Literacy Support (Primarily Year 7)",
+   "employer": "Sir John Talbot's School",
+   "hub": "UK (unspecified)",
+   "closes": "2027-01-11",
+   "type_id": 25,
+   "type_name": "Teaching route (cover supervisor, unqualified teacher, physics PGCE)",
+   "fit": 1.4,
+   "cv": "General graduate",
+   "why": "\"Science outreach presenter to high-school students; symposium co-organiser\" (ad mentions teaching)",
+   "angle": "STEM outreach to high-school students; workshop facilitation.",
+   "flags": [
+    "sponsor licence unknown"
+   ],
+   "url": "https://teaching-vacancies.service.gov.uk/jobs/higher-level-teaching-assistant-hlta-literacy-support-primarily-year-7",
+   "url_direct": "https://teaching-vacancies.service.gov.uk/jobs/higher-level-teaching-assistant-hlta-literacy-support-primarily-year-7",
+   "url_linkedin": "",
+   "first_seen": "2026-12-29",
+   "source": "Teaching Vacancies API (DfE)",
+   "ad_read": true,
+   "reviewed": false
+  },
+  {
+   "key": "1ff0fde95b5ca8b3",
+   "dup_keys": [],
+   "section": "low",
+   "sector": "Teaching",
+   "stage": "Public and academic",
+   "high_pay": false,
+   "pay": "£22,119 - £22,825",
+   "ideal": false,
+   "ideal_why": "",
+   "low_reason": "low fit score",
+   "broad": false,
+   "broad_why": "",
+   "title": "Teaching Assistant",
+   "employer": "The Meadows Primary Academy",
+   "hub": "UK (unspecified)",
+   "closes": "2027-01-08",
+   "type_id": 25,
+   "type_name": "Teaching route (cover supervisor, unqualified teacher, physics PGCE)",
+   "fit": 1.4,
+   "cv": "General graduate",
+   "why": "\"IT support lead for an accounting firm's COVID-19 move to digital operations; ran user workshops\" (ad mentions teaching)",
+   "angle": "STEM outreach to high-school students; workshop facilitation.",
+   "flags": [
+    "sponsor licence unknown",
+    "£22,119 - £22,825",
+    "dated 2026-12-28, first seen 2026-12-29; may be an older ad"
+   ],
+   "url": "https://teaching-vacancies.service.gov.uk/jobs/teaching-assistant-565a44d9-5540-4968-a543-15014c94dbc2",
+   "url_direct": "https://teaching-vacancies.service.gov.uk/jobs/teaching-assistant-565a44d9-5540-4968-a543-15014c94dbc2",
+   "url_linkedin": "",
+   "first_seen": "2026-12-29",
+   "source": "Teaching Vacancies API (DfE)",
+   "ad_read": true,
+   "reviewed": false
+  },
+  {
+   "key": "9c28ccb61fd08a7b",
+   "dup_keys": [],
+   "section": "low",
+   "sector": "Teaching",
+   "stage": "Public and academic",
+   "high_pay": false,
+   "pay": "",
+   "ideal": false,
+   "ideal_why": "",
+   "low_reason": "low fit score",
+   "broad": false,
+   "broad_why": "",
+   "title": "Educational Teaching Assistant",
+   "employer": "St John Fisher Catholic Voluntary Academy",
+   "hub": "UK (unspecified)",
+   "closes": "2027-01-03",
+   "type_id": 25,
+   "type_name": "Teaching route (cover supervisor, unqualified teacher, physics PGCE)",
+   "fit": 0.83,
+   "cv": "General graduate",
+   "why": "\"Science outreach presenter to high-school students; symposium co-organiser\" (ad mentions teaching)",
+   "angle": "STEM outreach to high-school students; workshop facilitation.",
+   "flags": [
+    "sponsor licence unknown",
+    "dated 2026-12-28, first seen 2026-12-29; may be an older ad"
+   ],
+   "url": "https://teaching-vacancies.service.gov.uk/jobs/educational-teaching-assistant-e1e625e8-7e50-4e62-807f-7649d7e8ed9a",
+   "url_direct": "https://teaching-vacancies.service.gov.uk/jobs/educational-teaching-assistant-e1e625e8-7e50-4e62-807f-7649d7e8ed9a",
+   "url_linkedin": "",
+   "first_seen": "2026-12-29",
+   "source": "Teaching Vacancies API (DfE)",
+   "ad_read": true,
+   "reviewed": false
+  },
+  {
+   "key": "dcad33913af399c1",
+   "dup_keys": [],
+   "section": "low",
+   "sector": "Other",
+   "stage": "Unknown",
+   "high_pay": false,
+   "pay": "",
+   "ideal": false,
+   "ideal_why": "",
+   "low_reason": "low fit score",
+   "broad": false,
+   "broad_why": "",
+   "title": "Online Tutor (KS3, GCSE and A Level), Self-employed",
+   "employer": "IMPACTbysaba",
+   "hub": "Remote-UK",
+   "closes": "rolling",
+   "type_id": 23,
+   "type_name": "Tutoring (physics, maths, Spanish)",
+   "fit": 0.27,
+   "cv": "General graduate",
+   "why": "\"Science outreach presenter to high-school students; symposium co-organiser\" (ad mentions teaching)",
+   "angle": "Outreach presenting and workshop delivery.",
+   "flags": [
+    "sponsor licence unknown",
+    "dated 2026-12-27, first seen 2026-12-29; may be an older ad"
+   ],
+   "url": "https://uk.indeed.com/viewjob?jk=9dbf5d85e03d80ce",
+   "url_direct": "",
+   "url_linkedin": "",
+   "first_seen": "2026-12-29",
+   "source": "Indeed UK (JobSpy)",
+   "ad_read": true,
+   "reviewed": false
   }
+ ],
+ "deadlines": [
+  {
+   "employer": "Lumentum UK",
+   "scheme": "Shift Process Engineer",
+   "closes": "2026-12-31"
+  },
+  {
+   "employer": "Atlas Copco Group",
+   "scheme": "Edwards Evolve - Global Procurement & Supply Chain Graduate Programme - UK",
+   "closes": "2026-12-31"
+  },
+  {
+   "employer": "Charlestown Community Primary School",
+   "scheme": "Teaching Assistant Level 1 - SEN 32 Hours",
+   "closes": "2026-12-31"
+  },
+  {
+   "employer": "Physicsworldjobs",
+   "scheme": "Fraunhofer UK Research Ltd: Graduate Photonics Engineer",
+   "closes": "2027-01-03"
+  },
+  {
+   "employer": "Bletchingley Village Primary School & Nursery",
+   "scheme": "Teaching Assistant",
+   "closes": "2027-01-04"
+  },
+  {
+   "employer": "University of St Andrews",
+   "scheme": "Technician (Research and Teaching) - TG1364",
+   "closes": "2027-01-04"
+  },
+  {
+   "employer": "Harris Academy South Norwood",
+   "scheme": "Higher Level Teaching Assistant",
+   "closes": "2027-01-04"
+  },
+  {
+   "employer": "Chislehurst School for Girls",
+   "scheme": "​Higher Level Teaching Assistant -  ​English, Maths and/or Science",
+   "closes": "2027-01-04"
+  },
+  {
+   "employer": "Ark St Alban's Academy",
+   "scheme": "Graduate Teaching Assistant",
+   "closes": "2027-01-04"
+  },
+  {
+   "employer": "Harris Academy Billericay",
+   "scheme": "Graduate Maths Tutor",
+   "closes": "2027-01-04"
+  },
+  {
+   "employer": "Morley College London",
+   "scheme": "IT Technician - (3 Months Fixed Term Contract)",
+   "closes": "2027-01-04"
+  },
+  {
+   "employer": "Morley College London",
+   "scheme": "Science Lab Technician / Demonstrator (0.3443 FTE)",
+   "closes": "2027-01-05"
+  },
+  {
+   "employer": "University of Nottingham",
+   "scheme": "PhD Studentship: Sustainable aviation fuel thermochemical modelling (ENG422)",
+   "closes": "2027-01-05"
+  },
+  {
+   "employer": "Binnies",
+   "scheme": "Graduate Flood and Coastal Consultant",
+   "closes": "2027-01-06"
+  },
+  {
+   "employer": "Canary Wharf Secondary",
+   "scheme": "Science Technician",
+   "closes": "2027-01-06"
+  },
+  {
+   "employer": "University of Leeds",
+   "scheme": "Knowledge Transfer Data Scientist (KTP Associate) (CSRIS1410)",
+   "closes": "2027-01-06"
+  },
+  {
+   "employer": "University of Leeds",
+   "scheme": "Clinical Research Technician (MHLCM1451)",
+   "closes": "2027-01-06"
+  },
+  {
+   "employer": "Springer Nature",
+   "scheme": "Subeditor",
+   "closes": "2027-01-07"
+  },
+  {
+   "employer": "Physicsworldjobs",
+   "scheme": "ELI Beamlines (ELI ERIC): Data Engineer (343)",
+   "closes": "2027-01-08"
+  },
+  {
+   "employer": "Egis Group",
+   "scheme": "Intern Aviation Consultant",
+   "closes": "2027-01-08"
+  },
+  {
+   "employer": "Nower Hill High School",
+   "scheme": "Science Technician",
+   "closes": "2027-01-08"
+  },
+  {
+   "employer": "University of Birmingham",
+   "scheme": "Electronic Teaching Support Technician - Engineering, Engineering and Physical Sciences - 52952 - Grade 5",
+   "closes": "2027-01-10"
+  },
+  {
+   "employer": "Herschel Grammar School",
+   "scheme": "Design and Technology Technician",
+   "closes": "2027-01-11"
+  },
+  {
+   "employer": "University of Bath",
+   "scheme": "Research Assistant (SS14137)",
+   "closes": "2027-01-11"
+  }
+ ],
+ "filtered": [],
+ "filtered_more": "",
+ "cv_version": "",
+ "source_health": [
+  {
+   "source": "Reed API",
+   "error": "RuntimeError: REED_API_KEY not set",
+   "days": 77
+  },
+  {
+   "source": "Adzuna API",
+   "error": "RuntimeError: ADZUNA_APP_ID / ADZUNA_APP_KEY not set",
+   "days": 77
+  },
+  {
+   "source": "Microsoft",
+   "error": "SSLError: HTTPSConnectionPool(host='gcsservices.careers.microsoft.com', port=443): Max retries exceeded with url: /searc",
+   "days": 77
+  },
+  {
+   "source": "ORCA Computing",
+   "error": "ConnectionError: HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/b",
+   "days": 77
+  },
+  {
+   "source": "Modo Energy",
+   "error": "ConnectionError: HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/b",
+   "days": 77
+  },
+  {
+   "source": "University of Cambridge",
+   "error": "ConnectionError: HTTPSConnectionPool(host='jobs.cam.ac.uk', port=443): Max retries exceeded with url: /job/?format=rss&u",
+   "days": 77
+  },
+  {
+   "source": "Aon",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "days": 13
+  },
+  {
+   "source": "Susquehanna (SIG)",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /api/jobs?location",
+   "days": 13
+  }
+ ],
+ "pipeline": {
+  "ready": {
+   "ready_at": "2026-12-29T12:15:38+00:00",
+   "pending": 14,
+   "ad_text": 14,
+   "gated": 2,
+   "fit_ge_2": 10,
+   "first_seen_days": [
+    "2026-12-29"
+   ],
+   "file": "/Users/danielito/Projects/job-radar/state/pending.jsonl"
+  },
+  "enrich": {
+   "enrich_at": "2026-12-29T12:14:50+00:00",
+   "needed": 34,
+   "seconds": 47,
+   "enriched": 17,
+   "failed": 4,
+   "skipped": 13,
+   "restage_dropped": 0,
+   "linkedin_fetched": 21,
+   "linkedin_blocked": true,
+   "skipped_by_notes": 0,
+   "hosts": {
+    "linkedin.com": {
+     "ok": 14
+    }
+   },
+   "runs": [
+    {
+     "enrich_at": "2026-12-29T07:20:31+00:00",
+     "needed": 3,
+     "seconds": 12,
+     "enriched": 0,
+     "failed": 3,
+     "skipped": 0,
+     "restage_dropped": 0,
+     "linkedin_fetched": 3,
+     "linkedin_blocked": false,
+     "skipped_by_notes": 0,
+     "hosts": {
+      "linkedin.com": {
+       "443": 3
+      }
+     }
+    },
+    {
+     "enrich_at": "2026-12-29T11:38:21+00:00",
+     "needed": 17,
+     "seconds": 19,
+     "enriched": 3,
+     "failed": 1,
+     "skipped": 13,
+     "restage_dropped": 0,
+     "linkedin_fetched": 4,
+     "linkedin_blocked": true,
+     "skipped_by_notes": 0,
+     "hosts": {
+      "linkedin.com": {
+       "ok": 3,
+       "429": 1,
+       "linkedin": 12
+      },
+      "physicsworldjobs.com": {
+       "too_short": 1
+      }
+     }
+    },
+    {
+     "enrich_at": "2026-12-29T12:14:50+00:00",
+     "needed": 14,
+     "seconds": 47,
+     "enriched": 14,
+     "failed": 0,
+     "skipped": 0,
+     "restage_dropped": 0,
+     "linkedin_fetched": 14,
+     "linkedin_blocked": false,
+     "skipped_by_notes": 0,
+     "hosts": {
+      "linkedin.com": {
+       "ok": 14
+      }
+     }
+    }
+   ]
+  }
+ }
 }
