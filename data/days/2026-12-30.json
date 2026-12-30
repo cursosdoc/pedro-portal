@@ -1,0 +1,440 @@
+{
+ "schema": 1,
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T08:57:02+00:00",
+ "status": "ok",
+ "data_refreshed": "2026-12-30",
+ "window_from": "2026-12-29T06:10:40+00:00",
+ "catch_up": true,
+ "days_covered": 2,
+ "first_digest": false,
+ "stats": {
+  "pending": 5,
+  "ad_text": 5,
+  "passed_gates": 4,
+  "kept": 0,
+  "shown": 5,
+  "held_over": 0,
+  "waiting_for_ad": 0,
+  "low": 5,
+  "removed": 0,
+  "excluded": 0,
+  "excluded_location": 0,
+  "excluded_clearance": 0,
+  "dropped": 0,
+  "sources_failed": 9,
+  "top": 0,
+  "check": 0,
+  "high_pay": 2,
+  "ideal": 0,
+  "broad": 0,
+  "startups": 0
+ },
+ "notes": [
+  "5 unlikely fits (gate, low score or reviewer call) are listed at the bottom with the reason, not hidden.",
+  "Ad text fetched for 2 postings today"
+ ],
+ "items": [
+  {
+   "key": "46db85c34bc23d7d",
+   "dup_keys": [],
+   "section": "low",
+   "sector": "Quant trading",
+   "stage": "Established",
+   "high_pay": true,
+   "pay": "",
+   "ideal": false,
+   "ideal_why": "",
+   "low_reason": "reviewer: students graduating December 2027 to October 2028 only; older ad dated 2026-07-13",
+   "broad": false,
+   "broad_why": "",
+   "title": "Quantitative Research Intern",
+   "employer": "DRW",
+   "hub": "London",
+   "closes": "rolling",
+   "type_id": 17,
+   "type_name": "Quant research / trading (graduate or intern)",
+   "fit": 3.63,
+   "cv": "Modelling and simulation",
+   "why": "\"Inkjet process simulator: droplet flight (Schiller-Naumann drag, Monte Carlo nozzle variation), impact/spreading (Pasandideh-Fard), fixation (Antoine evaporation, latex film formation); operating-window maps (github.com/pf-oc/inkjet-process-sim)\" (ad mentions high-performance computing, models, monte carlo, numerical)",
+   "angle": "Hypothesis, model, measured result; Monte Carlo and noise modelling; JAX.",
+   "flags": [
+    "sponsor licence unknown",
+    "PhD desirable",
+    "dated 2026-07-13, first seen 2026-12-30; may be an older ad"
+   ],
+   "url": "https://www.drw.com/work-at-drw/listings/quantitative-research-intern-3455016",
+   "url_direct": "https://www.drw.com/work-at-drw/listings/quantitative-research-intern-3455016",
+   "url_linkedin": "",
+   "first_seen": "2026-12-30",
+   "source": "Kadoa Quant Jobs",
+   "ad_read": true,
+   "reviewed": true
+  },
+  {
+   "key": "ba47714dbf9a2e67",
+   "dup_keys": [],
+   "section": "low",
+   "sector": "Teaching",
+   "stage": "Public and academic",
+   "high_pay": false,
+   "pay": "",
+   "ideal": false,
+   "ideal_why": "",
+   "low_reason": "low fit score",
+   "broad": false,
+   "broad_why": "",
+   "title": "Teaching Assistant",
+   "employer": "Holywell School",
+   "hub": "UK (unspecified)",
+   "closes": "2027-01-18",
+   "type_id": 25,
+   "type_name": "Teaching route (cover supervisor, unqualified teacher, physics PGCE)",
+   "fit": 1.4,
+   "cv": "General graduate",
+   "why": "\"Science outreach presenter to high-school students; symposium co-organiser\" (ad mentions teaching)",
+   "angle": "STEM outreach to high-school students; workshop facilitation.",
+   "flags": [
+    "sponsor licence unknown",
+    "dated 2026-12-29, first seen 2026-12-30; may be an older ad"
+   ],
+   "url": "https://teaching-vacancies.service.gov.uk/jobs/teaching-assistant-2f0c2c80-c3a5-4e6b-ac0c-6a3175529699",
+   "url_direct": "https://teaching-vacancies.service.gov.uk/jobs/teaching-assistant-2f0c2c80-c3a5-4e6b-ac0c-6a3175529699",
+   "url_linkedin": "",
+   "first_seen": "2026-12-30",
+   "source": "Teaching Vacancies API (DfE)",
+   "ad_read": true,
+   "reviewed": false
+  },
+  {
+   "key": "bf97d9228fe4ae06",
+   "dup_keys": [],
+   "section": "low",
+   "sector": "Teaching",
+   "stage": "Public and academic",
+   "high_pay": false,
+   "pay": "£19,272.25 - £19,891.45",
+   "ideal": false,
+   "ideal_why": "",
+   "low_reason": "low fit score",
+   "broad": false,
+   "broad_why": "",
+   "title": "SEMH Teaching Assistant",
+   "employer": "Whitefield Primary Academy",
+   "hub": "UK (unspecified)",
+   "closes": "2027-01-06",
+   "type_id": 25,
+   "type_name": "Teaching route (cover supervisor, unqualified teacher, physics PGCE)",
+   "fit": 1.24,
+   "cv": "General graduate",
+   "why": "\"IT support lead for an accounting firm's COVID-19 move to digital operations; ran user workshops\" (ad mentions language, teaching)",
+   "angle": "STEM outreach to high-school students; workshop facilitation.",
+   "flags": [
+    "sponsor licence unknown",
+    "fixed-term",
+    "£19,272.25 - £19,891.45",
+    "dated 2026-12-29, first seen 2026-12-30; may be an older ad"
+   ],
+   "url": "https://teaching-vacancies.service.gov.uk/jobs/semh-teaching-assistant-whitefield-primary-academy",
+   "url_direct": "https://teaching-vacancies.service.gov.uk/jobs/semh-teaching-assistant-whitefield-primary-academy",
+   "url_linkedin": "",
+   "first_seen": "2026-12-30",
+   "source": "Teaching Vacancies API (DfE)",
+   "ad_read": true,
+   "reviewed": false
+  },
+  {
+   "key": "3d6a9d092c400791",
+   "dup_keys": [],
+   "section": "low",
+   "sector": "Quant trading",
+   "stage": "Established",
+   "high_pay": true,
+   "pay": "",
+   "ideal": false,
+   "ideal_why": "",
+   "low_reason": "low fit score",
+   "broad": false,
+   "broad_why": "",
+   "title": "Trading Systems Engineer, Cumberland Mining",
+   "employer": "DRW",
+   "hub": "London",
+   "closes": "rolling",
+   "type_id": 17,
+   "type_name": "Quant research / trading (graduate or intern)",
+   "fit": 1.08,
+   "cv": "Data and machine learning",
+   "why": "\"Push-broom imaging spectrometer forward model and radiometric calibration; 5 noise sources; 0.05% RMS radiometric residual, 6 pm RMS wavelength accuracy (github.com/pf-oc/tropomi-cal-sim)\" (ad mentions python)",
+   "angle": "Hypothesis, model, measured result; Monte Carlo and noise modelling; JAX.",
+   "flags": [
+    "sponsor licence unknown",
+    "dated 2026-02-13, first seen 2026-12-30; may be an older ad"
+   ],
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/7614634",
+   "url_direct": "https://job-boards.greenhouse.io/drweng/jobs/7614634",
+   "url_linkedin": "",
+   "first_seen": "2026-12-30",
+   "source": "Kadoa Quant Jobs",
+   "ad_read": true,
+   "reviewed": false
+  },
+  {
+   "key": "11246fc0e851c5b8",
+   "dup_keys": [],
+   "section": "low",
+   "sector": "Teaching",
+   "stage": "Public and academic",
+   "high_pay": false,
+   "pay": "£26,427 - £28,153",
+   "ideal": false,
+   "ideal_why": "",
+   "low_reason": "low fit score",
+   "broad": false,
+   "broad_why": "",
+   "title": "Teaching Assistant / Learning Support Assistant - SEN",
+   "employer": "Watling View School",
+   "hub": "UK (unspecified)",
+   "closes": "2027-01-15",
+   "type_id": 25,
+   "type_name": "Teaching route (cover supervisor, unqualified teacher, physics PGCE)",
+   "fit": 0.83,
+   "cv": "General graduate",
+   "why": "\"IT support lead for an accounting firm's COVID-19 move to digital operations; ran user workshops\" (ad mentions teaching)",
+   "angle": "STEM outreach to high-school students; workshop facilitation.",
+   "flags": [
+    "sponsor licence unknown",
+    "£26,427 - £28,153",
+    "dated 2026-12-29, first seen 2026-12-30; may be an older ad"
+   ],
+   "url": "https://teaching-vacancies.service.gov.uk/jobs/teaching-assistant-learning-support-assistant-sen-7ca0a6a0-d7ba-49d0-83b4-9a2f9d3bd876",
+   "url_direct": "https://teaching-vacancies.service.gov.uk/jobs/teaching-assistant-learning-support-assistant-sen-7ca0a6a0-d7ba-49d0-83b4-9a2f9d3bd876",
+   "url_linkedin": "",
+   "first_seen": "2026-12-30",
+   "source": "Teaching Vacancies API (DfE)",
+   "ad_read": true,
+   "reviewed": false
+  }
+ ],
+ "deadlines": [
+  {
+   "employer": "Lumentum UK",
+   "scheme": "Shift Process Engineer",
+   "closes": "2026-12-31"
+  },
+  {
+   "employer": "Atlas Copco Group",
+   "scheme": "Edwards Evolve - Global Procurement & Supply Chain Graduate Programme - UK",
+   "closes": "2026-12-31"
+  },
+  {
+   "employer": "Charlestown Community Primary School",
+   "scheme": "Teaching Assistant Level 1 - SEN 32 Hours",
+   "closes": "2026-12-31"
+  },
+  {
+   "employer": "Physicsworldjobs",
+   "scheme": "Fraunhofer UK Research Ltd: Graduate Photonics Engineer",
+   "closes": "2027-01-03"
+  },
+  {
+   "employer": "Bletchingley Village Primary School & Nursery",
+   "scheme": "Teaching Assistant",
+   "closes": "2027-01-04"
+  },
+  {
+   "employer": "University of St Andrews",
+   "scheme": "Technician (Research and Teaching) - TG1364",
+   "closes": "2027-01-04"
+  },
+  {
+   "employer": "Harris Academy South Norwood",
+   "scheme": "Higher Level Teaching Assistant",
+   "closes": "2027-01-04"
+  },
+  {
+   "employer": "Chislehurst School for Girls",
+   "scheme": "​Higher Level Teaching Assistant -  ​English, Maths and/or Science",
+   "closes": "2027-01-04"
+  },
+  {
+   "employer": "Ark St Alban's Academy",
+   "scheme": "Graduate Teaching Assistant",
+   "closes": "2027-01-04"
+  },
+  {
+   "employer": "Harris Academy Billericay",
+   "scheme": "Graduate Maths Tutor",
+   "closes": "2027-01-04"
+  },
+  {
+   "employer": "Morley College London",
+   "scheme": "IT Technician - (3 Months Fixed Term Contract)",
+   "closes": "2027-01-04"
+  },
+  {
+   "employer": "Morley College London",
+   "scheme": "Science Lab Technician / Demonstrator (0.3443 FTE)",
+   "closes": "2027-01-05"
+  },
+  {
+   "employer": "University of Nottingham",
+   "scheme": "PhD Studentship: Sustainable aviation fuel thermochemical modelling (ENG422)",
+   "closes": "2027-01-05"
+  },
+  {
+   "employer": "Binnies",
+   "scheme": "Graduate Flood and Coastal Consultant",
+   "closes": "2027-01-06"
+  },
+  {
+   "employer": "Canary Wharf Secondary",
+   "scheme": "Science Technician",
+   "closes": "2027-01-06"
+  },
+  {
+   "employer": "University of Leeds",
+   "scheme": "Knowledge Transfer Data Scientist (KTP Associate) (CSRIS1410)",
+   "closes": "2027-01-06"
+  },
+  {
+   "employer": "University of Leeds",
+   "scheme": "Clinical Research Technician (MHLCM1451)",
+   "closes": "2027-01-06"
+  },
+  {
+   "employer": "Springer Nature",
+   "scheme": "Subeditor",
+   "closes": "2027-01-07"
+  },
+  {
+   "employer": "Physicsworldjobs",
+   "scheme": "ELI Beamlines (ELI ERIC): Data Engineer (343)",
+   "closes": "2027-01-08"
+  },
+  {
+   "employer": "Egis Group",
+   "scheme": "Intern Aviation Consultant",
+   "closes": "2027-01-08"
+  },
+  {
+   "employer": "Nower Hill High School",
+   "scheme": "Science Technician",
+   "closes": "2027-01-08"
+  },
+  {
+   "employer": "University of Birmingham",
+   "scheme": "Electronic Teaching Support Technician - Engineering, Engineering and Physical Sciences - 52952 - Grade 5",
+   "closes": "2027-01-10"
+  },
+  {
+   "employer": "Herschel Grammar School",
+   "scheme": "Design and Technology Technician",
+   "closes": "2027-01-11"
+  },
+  {
+   "employer": "University of Bath",
+   "scheme": "Research Assistant (SS14137)",
+   "closes": "2027-01-11"
+  }
+ ],
+ "filtered": [],
+ "filtered_more": "",
+ "cv_version": "",
+ "source_health": [
+  {
+   "source": "Reed API",
+   "error": "RuntimeError: REED_API_KEY not set",
+   "days": 78
+  },
+  {
+   "source": "Adzuna API",
+   "error": "RuntimeError: ADZUNA_APP_ID / ADZUNA_APP_KEY not set",
+   "days": 78
+  },
+  {
+   "source": "Microsoft",
+   "error": "SSLError: HTTPSConnectionPool(host='gcsservices.careers.microsoft.com', port=443): Max retries exceeded with url: /searc",
+   "days": 78
+  },
+  {
+   "source": "ORCA Computing",
+   "error": "ConnectionError: HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/b",
+   "days": 78
+  },
+  {
+   "source": "Modo Energy",
+   "error": "ConnectionError: HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/b",
+   "days": 78
+  },
+  {
+   "source": "University of Cambridge",
+   "error": "ConnectionError: HTTPSConnectionPool(host='jobs.cam.ac.uk', port=443): Max retries exceeded with url: /job/?format=rss&u",
+   "days": 78
+  },
+  {
+   "source": "Aon",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "days": 14
+  },
+  {
+   "source": "Susquehanna (SIG)",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /api/jobs?location",
+   "days": 14
+  }
+ ],
+ "pipeline": {
+  "ready": {
+   "ready_at": "2026-12-30T06:42:19+00:00",
+   "pending": 5,
+   "ad_text": 5,
+   "gated": 0,
+   "fit_ge_2": 1,
+   "first_seen_days": [
+    "2026-12-30"
+   ],
+   "file": "/Users/danielito/Projects/job-radar/state/pending.jsonl"
+  },
+  "enrich": {
+   "enrich_at": "2026-12-30T06:42:17+00:00",
+   "needed": 2,
+   "seconds": 1,
+   "enriched": 2,
+   "failed": 0,
+   "skipped": 0,
+   "restage_dropped": 0,
+   "linkedin_fetched": 0,
+   "linkedin_blocked": false,
+   "skipped_by_notes": 0,
+   "hosts": {
+    "drw.com": {
+     "ok": 1
+    },
+    "job-boards.greenhouse.io": {
+     "ok": 1
+    }
+   },
+   "runs": [
+    {
+     "enrich_at": "2026-12-30T06:42:17+00:00",
+     "needed": 2,
+     "seconds": 1,
+     "enriched": 2,
+     "failed": 0,
+     "skipped": 0,
+     "restage_dropped": 0,
+     "linkedin_fetched": 0,
+     "linkedin_blocked": false,
+     "skipped_by_notes": 0,
+     "hosts": {
+      "drw.com": {
+       "ok": 1
+      },
+      "job-boards.greenhouse.io": {
+       "ok": 1
+      }
+     }
+    }
+   ]
+  }
+ }
+}
