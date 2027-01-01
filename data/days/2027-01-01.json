@@ -1,0 +1,462 @@
+{
+  "schema": 1,
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T06:38:09+00:00",
+  "status": "ok",
+  "data_refreshed": "2027-01-01",
+  "window_from": "2026-12-30T00:37:00+00:00",
+  "catch_up": true,
+  "days_covered": 3,
+  "first_digest": false,
+  "stats": {
+    "pending": 7,
+    "ad_text": 7,
+    "passed_gates": 3,
+    "kept": 1,
+    "shown": 6,
+    "held_over": 0,
+    "waiting_for_ad": 0,
+    "low": 5,
+    "removed": 0,
+    "excluded": 1,
+    "excluded_location": 0,
+    "excluded_clearance": 0,
+    "dropped": 0,
+    "sources_failed": 9,
+    "top": 0,
+    "check": 0,
+    "high_pay": 2,
+    "ideal": 0,
+    "broad": 0,
+    "startups": 2
+  },
+  "notes": [
+    "1 excluded, not listed: 1 because they require a PhD.",
+    "5 unlikely fits (gate, low score or reviewer call) are listed at the bottom with the reason, not hidden.",
+    "Ad text fetched for 0 postings today"
+  ],
+  "items": [
+    {
+      "key": "e35747cedbf75216",
+      "dup_keys": [],
+      "section": "maybe",
+      "sector": "Fusion and nuclear",
+      "stage": "Scale-up",
+      "high_pay": false,
+      "pay": "£50,000 to £60,000",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "",
+      "broad": false,
+      "broad_why": "",
+      "title": "Diagnostic Scientist - Lasers",
+      "employer": "Tokamak Energy",
+      "hub": "Oxford-Harwell",
+      "closes": "rolling",
+      "type_id": 10,
+      "type_name": "Fusion and plasma",
+      "fit": 2.94,
+      "cv": "Lab and vacuum hardware",
+      "why": "\"Designed and implemented a dual-beam setup by integrating a secondary ion source into the main chamber\" and \"Maintained and repaired UHV components (gauges, valves, readouts); helped reassemble and test the ZERNIKELEIF facility\" (ad asks for designing experimental systems and hands-on optics)",
+      "angle": "Built and commissioned a dual-beam experimental setup; ready to bring that hands-on build experience to laser diagnostics for fusion plasmas.",
+      "flags": [
+        "sponsor licence unknown",
+        "£50,000 to £60,000",
+        "dated 2026-12-30, first seen 2027-01-01; may be an older ad",
+        "Master's accepted equally with PhD",
+        "role may be pitched above graduate level (key contributor or project lead); check seniority"
+      ],
+      "url": "https://apply.workable.com/j/03C27AE3DF",
+      "url_direct": "https://apply.workable.com/j/03C27AE3DF",
+      "url_linkedin": "",
+      "first_seen": "2027-01-01",
+      "source": "Tokamak Energy",
+      "ad_read": true,
+      "reviewed": true
+    },
+    {
+      "key": "f027f3e377252657",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "Other",
+      "stage": "Unknown",
+      "high_pay": false,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "reviewer: vocational qualification asked (NVQ Level 3 or apprenticeship) and facilities maintenance experience; off profile",
+      "broad": false,
+      "broad_why": "",
+      "title": "Multi Skilled Technician",
+      "employer": "Mitie",
+      "hub": "Manchester-Cheshire",
+      "closes": "rolling",
+      "type_id": 2,
+      "type_name": "Research / facility technician, experimental officer",
+      "fit": 2.31,
+      "cv": "Lab and vacuum hardware",
+      "why": "\"Maintained and repaired UHV components (gauges, valves, readouts); helped reassemble and test the ZERNIKELEIF facility\" (ad mentions cleanroom, maintenance)",
+      "angle": "Hands-on vacuum maintenance and instrument reassembly; comfortable owning shared equipment.",
+      "flags": [
+        "sponsor licence unknown",
+        "dated 2026-12-30, first seen 2027-01-01; may be an older ad"
+      ],
+      "url": "https://careers.mitie.com/jobs/vacancy/110852/description?_channelid=87",
+      "url_direct": "https://careers.mitie.com/jobs/vacancy/110852/description?_channelid=87",
+      "url_linkedin": "",
+      "first_seen": "2027-01-01",
+      "source": "Indeed UK (JobSpy)",
+      "ad_read": true,
+      "reviewed": true
+    },
+    {
+      "key": "346f65b456f839e9",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "Fusion and nuclear",
+      "stage": "Scale-up",
+      "high_pay": false,
+      "pay": "£50,000",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "reviewer: electrical apprenticeship or time served electrician asked; off profile",
+      "broad": false,
+      "broad_why": "",
+      "title": "Electrical Technician",
+      "employer": "Tokamak Energy",
+      "hub": "Oxford-Harwell",
+      "closes": "rolling",
+      "type_id": 2,
+      "type_name": "Research / facility technician, experimental officer",
+      "fit": 2.12,
+      "cv": "Lab and vacuum hardware",
+      "why": "\"Xe implantation at multiple incidence angles and energies; SRIM predictive models to guide experimental design\" (ad mentions hands-on, maintain)",
+      "angle": "Hands-on vacuum maintenance and instrument reassembly; comfortable owning shared equipment.",
+      "flags": [
+        "sponsor licence unknown",
+        "£50,000",
+        "dated 2026-12-30, first seen 2027-01-01; may be an older ad"
+      ],
+      "url": "https://apply.workable.com/j/C9378A3B3D",
+      "url_direct": "https://apply.workable.com/j/C9378A3B3D",
+      "url_linkedin": "",
+      "first_seen": "2027-01-01",
+      "source": "Tokamak Energy",
+      "ad_read": true,
+      "reviewed": true
+    },
+    {
+      "key": "6fa3677dab3e1e39",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "Quant trading",
+      "stage": "Established",
+      "high_pay": true,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "reviewer: 1 to 5+ years option trading experience at a top tier firm is a must",
+      "broad": false,
+      "broad_why": "",
+      "title": "Crypto Trader",
+      "employer": "DRW",
+      "hub": "London",
+      "closes": "rolling",
+      "type_id": 17,
+      "type_name": "Quant research / trading (graduate or intern)",
+      "fit": 1.64,
+      "cv": "Modelling and simulation",
+      "why": "\"SIMION ion optics and SRIM implantation modelling\" (ad mentions modelling, python)",
+      "angle": "Hypothesis, model, measured result; Monte Carlo and noise modelling; JAX.",
+      "flags": [
+        "sponsor licence unknown"
+      ],
+      "url": "https://job-boards.greenhouse.io/drweng/jobs/8523366",
+      "url_direct": "https://job-boards.greenhouse.io/drweng/jobs/8523366",
+      "url_linkedin": "",
+      "first_seen": "2027-01-01",
+      "source": "DRW",
+      "ad_read": true,
+      "reviewed": true
+    },
+    {
+      "key": "85093e0f3ee20a1f",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "Teaching",
+      "stage": "Public and academic",
+      "high_pay": false,
+      "pay": "£26,847",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "low fit score",
+      "broad": false,
+      "broad_why": "",
+      "title": "Teaching Assistant",
+      "employer": "Kirkby Stephen Grammar School",
+      "hub": "UK (unspecified)",
+      "closes": "2027-01-17",
+      "type_id": 25,
+      "type_name": "Teaching route (cover supervisor, unqualified teacher, physics PGCE)",
+      "fit": 1.4,
+      "cv": "General graduate",
+      "why": "\"Science outreach presenter to high-school students; symposium co-organiser\" (ad mentions teaching)",
+      "angle": "STEM outreach to high-school students; workshop facilitation.",
+      "flags": [
+        "sponsor licence unknown",
+        "part-time",
+        "£26,847",
+        "dated 2026-12-30, first seen 2027-01-01; may be an older ad"
+      ],
+      "url": "https://teaching-vacancies.service.gov.uk/jobs/teaching-assistant-14087cd1-14f8-40f5-9add-d43e035e410d",
+      "url_direct": "https://teaching-vacancies.service.gov.uk/jobs/teaching-assistant-14087cd1-14f8-40f5-9add-d43e035e410d",
+      "url_linkedin": "",
+      "first_seen": "2027-01-01",
+      "source": "Teaching Vacancies API (DfE)",
+      "ad_read": true,
+      "reviewed": false
+    },
+    {
+      "key": "a2312b14b592309b",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "Quant trading",
+      "stage": "Established",
+      "high_pay": true,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "low fit score",
+      "broad": false,
+      "broad_why": "",
+      "title": "Trading Systems Support Engineer​",
+      "employer": "DRW",
+      "hub": "London",
+      "closes": "rolling",
+      "type_id": 17,
+      "type_name": "Quant research / trading (graduate or intern)",
+      "fit": 1.02,
+      "cv": "Lab and vacuum hardware",
+      "why": "\"Maintained and repaired UHV components (gauges, valves, readouts); helped reassemble and test the ZERNIKELEIF facility\" (ad mentions troubleshoot)",
+      "angle": "Hypothesis, model, measured result; Monte Carlo and noise modelling; JAX.",
+      "flags": [
+        "sponsor licence unknown"
+      ],
+      "url": "https://job-boards.greenhouse.io/drweng/jobs/8523294",
+      "url_direct": "https://job-boards.greenhouse.io/drweng/jobs/8523294",
+      "url_linkedin": "",
+      "first_seen": "2027-01-01",
+      "source": "DRW",
+      "ad_read": true,
+      "reviewed": false
+    }
+  ],
+  "deadlines": [
+    {
+      "employer": "Physicsworldjobs",
+      "scheme": "Fraunhofer UK Research Ltd: Graduate Photonics Engineer",
+      "closes": "2027-01-03"
+    },
+    {
+      "employer": "Bletchingley Village Primary School & Nursery",
+      "scheme": "Teaching Assistant",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "University of St Andrews",
+      "scheme": "Technician (Research and Teaching) - TG1364",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "Harris Academy South Norwood",
+      "scheme": "Higher Level Teaching Assistant",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "Chislehurst School for Girls",
+      "scheme": "​Higher Level Teaching Assistant -  ​English, Maths and/or Science",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "Ark St Alban's Academy",
+      "scheme": "Graduate Teaching Assistant",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "Harris Academy Billericay",
+      "scheme": "Graduate Maths Tutor",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "Morley College London",
+      "scheme": "IT Technician - (3 Months Fixed Term Contract)",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "Morley College London",
+      "scheme": "Science Lab Technician / Demonstrator (0.3443 FTE)",
+      "closes": "2027-01-05"
+    },
+    {
+      "employer": "University of Nottingham",
+      "scheme": "PhD Studentship: Sustainable aviation fuel thermochemical modelling (ENG422)",
+      "closes": "2027-01-05"
+    },
+    {
+      "employer": "Binnies",
+      "scheme": "Graduate Flood and Coastal Consultant",
+      "closes": "2027-01-06"
+    },
+    {
+      "employer": "Canary Wharf Secondary",
+      "scheme": "Science Technician",
+      "closes": "2027-01-06"
+    },
+    {
+      "employer": "University of Leeds",
+      "scheme": "Knowledge Transfer Data Scientist (KTP Associate) (CSRIS1410)",
+      "closes": "2027-01-06"
+    },
+    {
+      "employer": "University of Leeds",
+      "scheme": "Clinical Research Technician (MHLCM1451)",
+      "closes": "2027-01-06"
+    },
+    {
+      "employer": "Springer Nature",
+      "scheme": "Subeditor",
+      "closes": "2027-01-07"
+    },
+    {
+      "employer": "Physicsworldjobs",
+      "scheme": "ELI Beamlines (ELI ERIC): Data Engineer (343)",
+      "closes": "2027-01-08"
+    },
+    {
+      "employer": "Egis Group",
+      "scheme": "Intern Aviation Consultant",
+      "closes": "2027-01-08"
+    },
+    {
+      "employer": "Nower Hill High School",
+      "scheme": "Science Technician",
+      "closes": "2027-01-08"
+    },
+    {
+      "employer": "University of Birmingham",
+      "scheme": "Electronic Teaching Support Technician - Engineering, Engineering and Physical Sciences - 52952 - Grade 5",
+      "closes": "2027-01-10"
+    },
+    {
+      "employer": "Herschel Grammar School",
+      "scheme": "Design and Technology Technician",
+      "closes": "2027-01-11"
+    },
+    {
+      "employer": "University of Bath",
+      "scheme": "Research Assistant (SS14137)",
+      "closes": "2027-01-11"
+    },
+    {
+      "employer": "Galliford Try",
+      "scheme": "Graduate Digital Visualisation Design Engineer 2027 - Environment",
+      "closes": "2027-01-14"
+    },
+    {
+      "employer": "Kelvin Nanotechnology",
+      "scheme": "Semiconductor Processing Technician",
+      "closes": "2027-01-15"
+    }
+  ],
+  "filtered": [],
+  "filtered_more": "",
+  "cv_version": "",
+  "source_health": [
+    {
+      "source": "Reed API",
+      "error": "RuntimeError: REED_API_KEY not set",
+      "days": 80
+    },
+    {
+      "source": "Adzuna API",
+      "error": "RuntimeError: ADZUNA_APP_ID / ADZUNA_APP_KEY not set",
+      "days": 80
+    },
+    {
+      "source": "Microsoft",
+      "error": "SSLError: HTTPSConnectionPool(host='gcsservices.careers.microsoft.com', port=443): Max retries exceeded with url: /searc",
+      "days": 80
+    },
+    {
+      "source": "ORCA Computing",
+      "error": "ConnectionError: HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/b",
+      "days": 80
+    },
+    {
+      "source": "Modo Energy",
+      "error": "ConnectionError: HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/b",
+      "days": 80
+    },
+    {
+      "source": "University of Cambridge",
+      "error": "ConnectionError: HTTPSConnectionPool(host='jobs.cam.ac.uk', port=443): Max retries exceeded with url: /job/?format=rss&u",
+      "days": 80
+    },
+    {
+      "source": "Aon",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "days": 16
+    },
+    {
+      "source": "Susquehanna (SIG)",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /api/jobs?location",
+      "days": 16
+    },
+    {
+      "source": "LinkedIn (JobSpy)",
+      "error": "RuntimeError: 3 searches failed; rate limited (429) 3 times; first: research assistant physics: LinkedIn response status",
+      "days": 3
+    }
+  ],
+  "pipeline": {
+    "ready": {
+      "ready_at": "2027-01-01T06:36:11+00:00",
+      "pending": 7,
+      "ad_text": 7,
+      "gated": 0,
+      "fit_ge_2": 3,
+      "first_seen_days": [
+        "2027-01-01"
+      ],
+      "file": "/Users/danielito/Projects/job-radar/state/pending.jsonl"
+    },
+    "enrich": {
+      "enrich_at": "2027-01-01T06:36:11+00:00",
+      "needed": 0,
+      "seconds": 0,
+      "enriched": 0,
+      "failed": 0,
+      "skipped": 0,
+      "restage_dropped": 0,
+      "linkedin_fetched": 0,
+      "linkedin_blocked": false,
+      "skipped_by_notes": 0,
+      "hosts": {},
+      "runs": [
+        {
+          "enrich_at": "2027-01-01T06:36:11+00:00",
+          "needed": 0,
+          "seconds": 0,
+          "enriched": 0,
+          "failed": 0,
+          "skipped": 0,
+          "restage_dropped": 0,
+          "linkedin_fetched": 0,
+          "linkedin_blocked": false,
+          "skipped_by_notes": 0,
+          "hosts": {}
+        }
+      ]
+    }
+  }
+}
