@@ -1,0 +1,482 @@
+{
+  "schema": 1,
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T07:53:33+00:00",
+  "status": "ok",
+  "data_refreshed": "2027-01-02",
+  "window_from": "2027-01-01T00:30:06+00:00",
+  "catch_up": true,
+  "days_covered": 2,
+  "first_digest": false,
+  "stats": {
+    "pending": 8,
+    "ad_text": 8,
+    "passed_gates": 4,
+    "kept": 1,
+    "shown": 6,
+    "held_over": 0,
+    "waiting_for_ad": 0,
+    "low": 5,
+    "removed": 0,
+    "excluded": 2,
+    "excluded_location": 0,
+    "excluded_clearance": 0,
+    "dropped": 0,
+    "sources_failed": 10,
+    "top": 0,
+    "check": 0,
+    "high_pay": 2,
+    "ideal": 0,
+    "broad": 0,
+    "startups": 0
+  },
+  "notes": [
+    "2 excluded, not listed: 1 for seniority or experience (more than 2 years); 1 because they require a PhD.",
+    "5 unlikely fits (gate, low score or reviewer call) are listed at the bottom with the reason, not hidden.",
+    "Ad text fetched for 4 postings today"
+  ],
+  "items": [
+    {
+      "key": "24275ce4caf5cca4",
+      "dup_keys": [],
+      "section": "maybe",
+      "sector": "Teaching",
+      "stage": "Established",
+      "high_pay": false,
+      "pay": "£27,987 - £31,644",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "",
+      "broad": false,
+      "broad_why": "",
+      "title": "Biology Technician",
+      "employer": "GDST",
+      "hub": "South Wales",
+      "closes": "rolling",
+      "type_id": 2,
+      "type_name": "Research / facility technician, experimental officer",
+      "fit": 2.5,
+      "cv": "Lab and vacuum hardware",
+      "why": "\"Maintained and repaired UHV components (gauges, valves, readouts); helped reassemble and test the ZERNIKELEIF facility\" matches the ask for previous laboratory experience handling equipment",
+      "angle": "Research lab experience keeping shared equipment working, ready to prepare practicals and look after a school science department.",
+      "flags": [
+        "sponsor licence unknown",
+        "£27,987 - £31,644",
+        "dated 2026-12-30, first seen 2027-01-02; may be an older ad",
+        "part time, term time",
+        "school technician post (GDST)"
+      ],
+      "url": "https://gdst.schoolrecruiter.com/job/biology-technician-1591873/?lang=en-GB",
+      "url_direct": "https://gdst.schoolrecruiter.com/job/biology-technician-1591873/?lang=en-GB",
+      "url_linkedin": "",
+      "first_seen": "2027-01-02",
+      "source": "Indeed UK (JobSpy)",
+      "ad_read": true,
+      "reviewed": true
+    },
+    {
+      "key": "f1fbad9289d5cd38",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "NHS",
+      "stage": "Public and academic",
+      "high_pay": false,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "reviewer: HCPC registration in Histocompatibility and Immunogenetics or STP graduate required",
+      "broad": false,
+      "broad_why": "",
+      "title": "Clinical Scientist",
+      "employer": "NHS",
+      "hub": "Manchester-Cheshire",
+      "closes": "rolling",
+      "type_id": 27,
+      "type_name": "Medical physics / clinical science (NHS)",
+      "fit": 2.15,
+      "cv": "General graduate",
+      "why": "\"IT support lead for an accounting firm's COVID-19 move to digital operations; ran user workshops\" (ad mentions graduate, presentation)",
+      "angle": "Radiation-matter interaction modelling (SRIM) and instrument QA mindset.",
+      "flags": [
+        "sponsor licence unknown",
+        "dated 2026-12-31, first seen 2027-01-02; may be an older ad"
+      ],
+      "url": "https://mft.nhs.uk/careers/search-apply/?ref=Indeed#!/job/v8476409?_ts=",
+      "url_direct": "https://mft.nhs.uk/careers/search-apply/?ref=Indeed#!/job/v8476409?_ts=",
+      "url_linkedin": "",
+      "first_seen": "2027-01-02",
+      "source": "Indeed UK (JobSpy)",
+      "ad_read": true,
+      "reviewed": true
+    },
+    {
+      "key": "7d24a6232661acfa",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "Quant trading",
+      "stage": "Established",
+      "high_pay": true,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "reviewer: option trading experience at a top tier trading firm is a must",
+      "broad": false,
+      "broad_why": "",
+      "title": "Crypto Trader",
+      "employer": "DRW",
+      "hub": "London",
+      "closes": "rolling",
+      "type_id": 17,
+      "type_name": "Quant research / trading (graduate or intern)",
+      "fit": 1.64,
+      "cv": "Modelling and simulation",
+      "why": "\"SIMION ion optics and SRIM implantation modelling\" (ad mentions modelling, python)",
+      "angle": "Hypothesis, model, measured result; Monte Carlo and noise modelling; JAX.",
+      "flags": [
+        "sponsor licence unknown",
+        "dated 2026-12-31, first seen 2027-01-02; may be an older ad"
+      ],
+      "url": "https://www.drw.com/work-at-drw/listings/crypto-trader-3690354",
+      "url_direct": "https://www.drw.com/work-at-drw/listings/crypto-trader-3690354",
+      "url_linkedin": "",
+      "first_seen": "2027-01-02",
+      "source": "Kadoa Quant Jobs",
+      "ad_read": true,
+      "reviewed": true
+    },
+    {
+      "key": "70333a87b0058d52",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "Teaching",
+      "stage": "Public and academic",
+      "high_pay": false,
+      "pay": "£24,705",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "low fit score",
+      "broad": false,
+      "broad_why": "",
+      "title": "Pathways Teaching Assistant",
+      "employer": "Southern Cross School",
+      "hub": "Manchester-Cheshire",
+      "closes": "2027-01-13",
+      "type_id": 25,
+      "type_name": "Teaching route (cover supervisor, unqualified teacher, physics PGCE)",
+      "fit": 1.55,
+      "cv": "General graduate",
+      "why": "\"Science outreach presenter to high-school students; symposium co-organiser\" (ad mentions teaching)",
+      "angle": "STEM outreach to high-school students; workshop facilitation.",
+      "flags": [
+        "sponsor licence unknown",
+        "£24,705",
+        "dated 2027-01-01, first seen 2027-01-02; may be an older ad"
+      ],
+      "url": "https://teaching-vacancies.service.gov.uk/jobs/pathways-teaching-assistant-5cccf835-efd7-4679-8189-2be65b81c106",
+      "url_direct": "https://teaching-vacancies.service.gov.uk/jobs/pathways-teaching-assistant-5cccf835-efd7-4679-8189-2be65b81c106",
+      "url_linkedin": "",
+      "first_seen": "2027-01-02",
+      "source": "Teaching Vacancies API (DfE)",
+      "ad_read": true,
+      "reviewed": false
+    },
+    {
+      "key": "a2edd1756b23f599",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "Teaching",
+      "stage": "Public and academic",
+      "high_pay": false,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "low fit score",
+      "broad": false,
+      "broad_why": "",
+      "title": "SEND Teaching Assistant",
+      "employer": "Willow Tree Primary School",
+      "hub": "UK (unspecified)",
+      "closes": "2027-01-13",
+      "type_id": 25,
+      "type_name": "Teaching route (cover supervisor, unqualified teacher, physics PGCE)",
+      "fit": 1.4,
+      "cv": "General graduate",
+      "why": "\"IT support lead for an accounting firm's COVID-19 move to digital operations; ran user workshops\" (ad mentions teaching)",
+      "angle": "STEM outreach to high-school students; workshop facilitation.",
+      "flags": [
+        "sponsor licence unknown",
+        "dated 2027-01-01, first seen 2027-01-02; may be an older ad"
+      ],
+      "url": "https://teaching-vacancies.service.gov.uk/jobs/send-teaching-assistant-c5fbc5f8-5cd8-45e3-a6e7-d8ab5e69f66e",
+      "url_direct": "https://teaching-vacancies.service.gov.uk/jobs/send-teaching-assistant-c5fbc5f8-5cd8-45e3-a6e7-d8ab5e69f66e",
+      "url_linkedin": "",
+      "first_seen": "2027-01-02",
+      "source": "Teaching Vacancies API (DfE)",
+      "ad_read": true,
+      "reviewed": false
+    },
+    {
+      "key": "6f991b149a36f939",
+      "dup_keys": [],
+      "section": "low",
+      "sector": "Quant trading",
+      "stage": "Established",
+      "high_pay": true,
+      "pay": "",
+      "ideal": false,
+      "ideal_why": "",
+      "low_reason": "low fit score",
+      "broad": false,
+      "broad_why": "",
+      "title": "Trading Systems Support Engineer​",
+      "employer": "DRW",
+      "hub": "London",
+      "closes": "rolling",
+      "type_id": 17,
+      "type_name": "Quant research / trading (graduate or intern)",
+      "fit": 1.02,
+      "cv": "Lab and vacuum hardware",
+      "why": "\"Maintained and repaired UHV components (gauges, valves, readouts); helped reassemble and test the ZERNIKELEIF facility\" (ad mentions troubleshoot)",
+      "angle": "Hypothesis, model, measured result; Monte Carlo and noise modelling; JAX.",
+      "flags": [
+        "sponsor licence unknown",
+        "dated 2026-12-31, first seen 2027-01-02; may be an older ad"
+      ],
+      "url": "https://www.drw.com/work-at-drw/listings/trading-systems-support-engineer-3690303",
+      "url_direct": "https://www.drw.com/work-at-drw/listings/trading-systems-support-engineer-3690303",
+      "url_linkedin": "",
+      "first_seen": "2027-01-02",
+      "source": "Kadoa Quant Jobs",
+      "ad_read": true,
+      "reviewed": false
+    }
+  ],
+  "deadlines": [
+    {
+      "employer": "Physicsworldjobs",
+      "scheme": "Fraunhofer UK Research Ltd: Graduate Photonics Engineer",
+      "closes": "2027-01-03"
+    },
+    {
+      "employer": "Bletchingley Village Primary School & Nursery",
+      "scheme": "Teaching Assistant",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "University of St Andrews",
+      "scheme": "Technician (Research and Teaching) - TG1364",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "Harris Academy South Norwood",
+      "scheme": "Higher Level Teaching Assistant",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "Chislehurst School for Girls",
+      "scheme": "​Higher Level Teaching Assistant -  ​English, Maths and/or Science",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "Ark St Alban's Academy",
+      "scheme": "Graduate Teaching Assistant",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "Harris Academy Billericay",
+      "scheme": "Graduate Maths Tutor",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "Morley College London",
+      "scheme": "IT Technician - (3 Months Fixed Term Contract)",
+      "closes": "2027-01-04"
+    },
+    {
+      "employer": "Morley College London",
+      "scheme": "Science Lab Technician / Demonstrator (0.3443 FTE)",
+      "closes": "2027-01-05"
+    },
+    {
+      "employer": "University of Nottingham",
+      "scheme": "PhD Studentship: Sustainable aviation fuel thermochemical modelling (ENG422)",
+      "closes": "2027-01-05"
+    },
+    {
+      "employer": "Binnies",
+      "scheme": "Graduate Flood and Coastal Consultant",
+      "closes": "2027-01-06"
+    },
+    {
+      "employer": "Canary Wharf Secondary",
+      "scheme": "Science Technician",
+      "closes": "2027-01-06"
+    },
+    {
+      "employer": "University of Leeds",
+      "scheme": "Knowledge Transfer Data Scientist (KTP Associate) (CSRIS1410)",
+      "closes": "2027-01-06"
+    },
+    {
+      "employer": "University of Leeds",
+      "scheme": "Clinical Research Technician (MHLCM1451)",
+      "closes": "2027-01-06"
+    },
+    {
+      "employer": "Springer Nature",
+      "scheme": "Subeditor",
+      "closes": "2027-01-07"
+    },
+    {
+      "employer": "Physicsworldjobs",
+      "scheme": "ELI Beamlines (ELI ERIC): Data Engineer (343)",
+      "closes": "2027-01-08"
+    },
+    {
+      "employer": "Egis Group",
+      "scheme": "Intern Aviation Consultant",
+      "closes": "2027-01-08"
+    },
+    {
+      "employer": "Nower Hill High School",
+      "scheme": "Science Technician",
+      "closes": "2027-01-08"
+    },
+    {
+      "employer": "University of Birmingham",
+      "scheme": "Electronic Teaching Support Technician - Engineering, Engineering and Physical Sciences - 52952 - Grade 5",
+      "closes": "2027-01-10"
+    },
+    {
+      "employer": "Herschel Grammar School",
+      "scheme": "Design and Technology Technician",
+      "closes": "2027-01-11"
+    },
+    {
+      "employer": "University of Bath",
+      "scheme": "Research Assistant (SS14137)",
+      "closes": "2027-01-11"
+    },
+    {
+      "employer": "Galliford Try",
+      "scheme": "Graduate Digital Visualisation Design Engineer 2027 - Environment",
+      "closes": "2027-01-14"
+    },
+    {
+      "employer": "Kelvin Nanotechnology",
+      "scheme": "Semiconductor Processing Technician",
+      "closes": "2027-01-15"
+    }
+  ],
+  "filtered": [],
+  "filtered_more": "",
+  "cv_version": "",
+  "source_health": [
+    {
+      "source": "Reed API",
+      "error": "RuntimeError: REED_API_KEY not set",
+      "days": 81
+    },
+    {
+      "source": "Adzuna API",
+      "error": "RuntimeError: ADZUNA_APP_ID / ADZUNA_APP_KEY not set",
+      "days": 81
+    },
+    {
+      "source": "Microsoft",
+      "error": "SSLError: HTTPSConnectionPool(host='gcsservices.careers.microsoft.com', port=443): Max retries exceeded with url: /searc",
+      "days": 81
+    },
+    {
+      "source": "ORCA Computing",
+      "error": "ConnectionError: HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/b",
+      "days": 81
+    },
+    {
+      "source": "Modo Energy",
+      "error": "ConnectionError: HTTPSConnectionPool(host='boards-api.eu.greenhouse.io', port=443): Max retries exceeded with url: /v1/b",
+      "days": 81
+    },
+    {
+      "source": "University of Cambridge",
+      "error": "ConnectionError: HTTPSConnectionPool(host='jobs.cam.ac.uk', port=443): Max retries exceeded with url: /job/?format=rss&u",
+      "days": 81
+    },
+    {
+      "source": "Aon",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+      "days": 17
+    },
+    {
+      "source": "Susquehanna (SIG)",
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /api/jobs?location",
+      "days": 17
+    },
+    {
+      "source": "LinkedIn (JobSpy)",
+      "error": "RuntimeError: 3 searches failed; rate limited (429) 3 times; first: research assistant physics: LinkedIn response status",
+      "days": 4
+    }
+  ],
+  "pipeline": {
+    "ready": {
+      "ready_at": "2027-01-02T06:35:25+00:00",
+      "pending": 8,
+      "ad_text": 8,
+      "gated": 0,
+      "fit_ge_2": 2,
+      "first_seen_days": [
+        "2027-01-02"
+      ],
+      "file": "/Users/danielito/Projects/job-radar/state/pending.jsonl"
+    },
+    "enrich": {
+      "enrich_at": "2027-01-02T06:35:23+00:00",
+      "needed": 4,
+      "seconds": 1,
+      "enriched": 4,
+      "failed": 0,
+      "skipped": 0,
+      "restage_dropped": 0,
+      "linkedin_fetched": 0,
+      "linkedin_blocked": false,
+      "skipped_by_notes": 0,
+      "hosts": {
+        "drw.com": {
+          "ok": 2
+        },
+        "job-boards.greenhouse.io": {
+          "ok": 1
+        },
+        "optiver.com": {
+          "ok": 1
+        }
+      },
+      "runs": [
+        {
+          "enrich_at": "2027-01-02T06:35:23+00:00",
+          "needed": 4,
+          "seconds": 1,
+          "enriched": 4,
+          "failed": 0,
+          "skipped": 0,
+          "restage_dropped": 0,
+          "linkedin_fetched": 0,
+          "linkedin_blocked": false,
+          "skipped_by_notes": 0,
+          "hosts": {
+            "drw.com": {
+              "ok": 2
+            },
+            "job-boards.greenhouse.io": {
+              "ok": 1
+            },
+            "optiver.com": {
+              "ok": 1
+            }
+          }
+        }
+      ]
+    }
+  }
+}
